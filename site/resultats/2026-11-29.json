@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "c112b976d4962fb1d76ab831f445786ffe60a618",
-  "run_id": "46251384638",
+  "commit": "f2f5908ae27776f13cd3a7c2927514d11ceb2d7b",
+  "run_id": "46252607451",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-29",
- "genere_le_utc": "2026-11-29T10:17:35Z",
+ "genere_le_utc": "2026-11-29T10:33:19Z",
  "nb_courses": 68,
  "compte_par_statut": {
-  "EN_ATTENTE": 67,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 66,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "a71733cff0f3d841ae4606ea371115c225e72eb8d456c72de452559488749288",
+ "empreinte_sha256": "a69e31ecb47df96e26cd91d6399d8938429c8bccc40dcd540d3bddb8e1e7b4b5",
  "courses": [
   {
    "course_id": "R1C1_29112026_AUTEUIL",
@@ -630,7 +630,7 @@
     "verifiee_le_utc": "2026-11-29T10:15:21Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-29T10:15:21Z",
-    "derniere_verification_utc": "2026-11-29T10:15:21Z"
+    "derniere_verification_utc": "2026-11-29T10:30:25Z"
    },
    "correction": {
     "version": 2,
@@ -685,15 +685,63 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 2,
+     "nom": "SAMMY BOY (BEL)",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 11,
+     "nom": "LATINO BEJI",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 15,
+     "nom": "IDEAL DE BANNES",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 4,
+     "nom": "LUMIO FALL",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 8,
+     "nom": "LILI",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    2,
+    11,
+    15,
+    4,
+    8
+   ],
+   "non_classes": [
+    {
+     "num": 7,
+     "nom": "KENZO D'EVA",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 13,
+     "nom": "HARLEY DE QUARO",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -705,21 +753,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29112026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-11-29T10:30:25Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-11-29T10:30:25Z",
+    "derniere_verification_utc": "2026-11-29T10:30:25Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-11-29T10:30:25Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       2,
+       11,
+       15,
+       4,
+       8
+      ]
+     }
+    ]
    }
   },
   {
@@ -744,7 +807,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -2473,7 +2536,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
