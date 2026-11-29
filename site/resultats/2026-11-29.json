@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "f2f5908ae27776f13cd3a7c2927514d11ceb2d7b",
-  "run_id": "46252607451",
+  "commit": "f30a7d754fc00ae4d9548fd7635c4786afa38b13",
+  "run_id": "46253840533",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-29",
- "genere_le_utc": "2026-11-29T10:33:19Z",
+ "genere_le_utc": "2026-11-29T10:47:47Z",
  "nb_courses": 68,
  "compte_par_statut": {
-  "EN_ATTENTE": 66,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 1,
+  "EN_ATTENTE": 65,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "a69e31ecb47df96e26cd91d6399d8938429c8bccc40dcd540d3bddb8e1e7b4b5",
+ "empreinte_sha256": "5134533230acddbf385e54dc1da4352dad9f8c3847e3902a434a977b585b5e02",
  "courses": [
   {
    "course_id": "R1C1_29112026_AUTEUIL",
@@ -40,7 +40,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -630,7 +630,7 @@
     "verifiee_le_utc": "2026-11-29T10:15:21Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-29T10:15:21Z",
-    "derniere_verification_utc": "2026-11-29T10:30:25Z"
+    "derniere_verification_utc": "2026-11-29T10:45:21Z"
    },
    "correction": {
     "version": 2,
@@ -685,11 +685,11 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -721,6 +721,54 @@
      "num": 8,
      "nom": "LILI",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 6,
+     "nom": "L'AS DE CAZOULENE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 5,
+     "nom": "IBACA",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 14,
+     "nom": "INVICTUS NAR",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 10,
+     "nom": "JEANBLANC DUEM",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 3,
+     "nom": "JILOU DU RADON",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 9,
+     "nom": "INSTANT DU BOIS",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 1,
+     "nom": "JAMAICAIN D'ORTUGE",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 12,
+     "nom": "IMHOTEP BUROIS",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -728,7 +776,15 @@
     11,
     15,
     4,
-    8
+    8,
+    6,
+    5,
+    14,
+    10,
+    3,
+    9,
+    1,
+    12
    ],
    "non_classes": [
     {
@@ -744,11 +800,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "2": 2.9
+    },
+    "simple_place": {
+     "2": 1.6,
+     "11": 1.4,
+     "15": 5.6
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "2-11",
+      "dividende_pour_1_eur": 4.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-11",
+      "dividende_pour_1_eur": 3.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-15",
+      "dividende_pour_1_eur": 16.9
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "11-15",
+      "dividende_pour_1_eur": 15.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-11",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-15",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-4",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-15",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-4",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "15-4",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "2-11-15",
+      "dividende_pour_1_eur": 75.5
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "2-11-15-4",
+      "dividende_pour_1_eur": 4.5
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -758,14 +881,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-11-29T10:30:25Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-11-29T10:45:21Z",
+    "verifiee_le_utc": "2026-11-29T10:45:21Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-11-29T10:30:25Z",
-    "derniere_verification_utc": "2026-11-29T10:30:25Z"
+    "derniere_modification_utc": "2026-11-29T10:45:21Z",
+    "derniere_verification_utc": "2026-11-29T10:45:21Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -780,6 +903,28 @@
        15,
        4,
        8
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-11-29T10:45:21Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       2,
+       11,
+       15,
+       4,
+       8,
+       6,
+       5,
+       14,
+       10,
+       3,
+       9,
+       1,
+       12
       ]
      }
     ]
@@ -2532,41 +2677,157 @@
     "partants_actifs": 10
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 7,
+     "nom": "OYAT GEDE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 9,
+     "nom": "OLYMPE DU PONT",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 10,
+     "nom": "OUTSIDER DE KACY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 8,
+     "nom": "OLYMPE DANCER",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 6,
+     "nom": "ODE A L'AMOUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 5,
+     "nom": "ONESCO",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 1,
+     "nom": "OKENOBI DAIRPET",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    7,
+    9,
+    10,
+    8,
+    6,
+    5,
+    1
+   ],
+   "non_classes": [
+    {
+     "num": 2,
+     "nom": "OUI OUI",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 3,
+     "nom": "ODIN JOME",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 4,
+     "nom": "OLADY DANICA",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "7": 2.2
+    },
+    "simple_place": {
+     "7": 1.1,
+     "9": 1.1,
+     "10": 1.1
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "7-9",
+      "dividende_pour_1_eur": 2.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-9",
+      "dividende_pour_1_eur": 1.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 1.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-10",
+      "dividende_pour_1_eur": 1.2
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "7-9-10",
+      "dividende_pour_1_eur": 3.6
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29112026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-11-29T10:45:21Z",
+    "definitive_depuis_utc": "2026-11-29T10:45:21Z",
+    "verifiee_le_utc": "2026-11-29T10:45:21Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-11-29T10:45:21Z",
+    "derniere_verification_utc": "2026-11-29T10:45:21Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-11-29T10:45:21Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       7,
+       9,
+       10,
+       8,
+       6,
+       5,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -2591,7 +2852,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
