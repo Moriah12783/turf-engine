@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "ac4f9f091072947c2dae299918db121a621b2e95",
-  "run_id": "46250110775",
+  "commit": "c112b976d4962fb1d76ab831f445786ffe60a618",
+  "run_id": "46251384638",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-29",
- "genere_le_utc": "2026-11-29T10:02:31Z",
+ "genere_le_utc": "2026-11-29T10:17:35Z",
  "nb_courses": 68,
  "compte_par_statut": {
   "EN_ATTENTE": 67,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 0,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "89870f2dfc9c4180a999b5a85ff3ecdd7c788414b3382fa48647fdebd7bafb86",
+ "empreinte_sha256": "a71733cff0f3d841ae4606ea371115c225e72eb8d456c72de452559488749288",
  "courses": [
   {
    "course_id": "R1C1_29112026_AUTEUIL",
@@ -481,11 +481,11 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "FIN_COURSE"
    },
    "classement": [
     {
@@ -496,41 +496,46 @@
     },
     {
      "rang": 2,
-     "num": 7,
-     "nom": "JOYAU WINNER",
-     "dead_heat": false
-    },
-    {
-     "rang": 3,
      "num": 10,
      "nom": "JOYAU DE FAEL",
      "dead_heat": false
     },
     {
-     "rang": 4,
+     "rang": 3,
      "num": 8,
      "nom": "JAPAN GIRL",
      "dead_heat": false
     },
     {
-     "rang": 5,
+     "rang": 4,
      "num": 12,
      "nom": "GAPACHE DE HOUELLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 15,
+     "nom": "JANGO BELLO",
      "dead_heat": false
     }
    ],
    "arrivee": [
     6,
-    7,
     10,
     8,
-    12
+    12,
+    15
    ],
    "non_classes": [
     {
      "num": 3,
      "nom": "INCERTAIN LANCELOT",
      "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 7,
+     "nom": "JOYAU WINNER",
+     "incident": "DISTANCE"
     },
     {
      "num": 11,
@@ -540,11 +545,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "6": 7.1
+    },
+    "simple_place": {
+     "6": 2.7,
+     "10": 1.7,
+     "8": 3.1
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "6-10",
+      "dividende_pour_1_eur": 18.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-10",
+      "dividende_pour_1_eur": 7.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-8",
+      "dividende_pour_1_eur": 12.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "10-8",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-10",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-8",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-12",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "10-8",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "10-12",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-12",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "6-10-8",
+      "dividende_pour_1_eur": 64.1
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "6-10-8-12",
+      "dividende_pour_1_eur": 7.8
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -554,15 +626,15 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-11-29T10:00:23Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-11-29T10:15:21Z",
+    "verifiee_le_utc": "2026-11-29T10:15:21Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-11-29T10:00:23Z",
-    "derniere_verification_utc": "2026-11-29T10:00:23Z"
+    "derniere_modification_utc": "2026-11-29T10:15:21Z",
+    "derniere_verification_utc": "2026-11-29T10:15:21Z"
    },
    "correction": {
-    "version": 1,
-    "nb_corrections": 0,
+    "version": 2,
+    "nb_corrections": 1,
     "historique": [
      {
       "version": 1,
@@ -576,6 +648,20 @@
        10,
        8,
        12
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "CORRECTION_CLASSEMENT",
+      "horodatage_utc": "2026-11-29T10:15:21Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       6,
+       10,
+       8,
+       12,
+       15
       ]
      }
     ]
