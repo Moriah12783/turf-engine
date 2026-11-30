@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "19f7a9f4f18c1b94f521164e1f03b70546f6fa57",
-  "run_id": "46427497558",
+  "commit": "feb9c554879d9f4c60140617d8961bd15fc148f7",
+  "run_id": "46429019044",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-30",
- "genere_le_utc": "2026-11-30T13:24:24Z",
+ "genere_le_utc": "2026-11-30T13:33:28Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 9,
+  "EN_ATTENTE": 21,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 11,
   "ANNULEE": 0
  },
- "empreinte_sha256": "3da42505d4ddac4204d10484d7739df6c6f853d24bf3ef8c66acc637be05a21b",
+ "empreinte_sha256": "d315615b93ab067b00656ac6f2b244897482cc416180f6140bc518b2aaaf8730",
  "courses": [
   {
    "course_id": "R1C1_30112026_VINCENNES",
@@ -302,7 +302,7 @@
     "verifiee_le_utc": "2026-11-30T13:06:23Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:15:23Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -864,7 +864,7 @@
     "verifiee_le_utc": "2026-11-30T11:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:06:19Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1074,7 +1074,7 @@
     "verifiee_le_utc": "2026-11-30T11:45:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:45:22Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1298,7 +1298,7 @@
     "verifiee_le_utc": "2026-11-30T12:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:15:25Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1471,7 +1471,7 @@
     "verifiee_le_utc": "2026-11-30T12:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:45:24Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1514,15 +1514,87 @@
     "partants_actifs": 11
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 9,
+     "nom": "MR RAFFLES",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 10,
+     "nom": "MAPREFERENCE ALLEN",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 12,
+     "nom": "MAESTRO DU LARGE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 11,
+     "nom": "MON BONHEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 2,
+     "nom": "MASTER VILLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 1,
+     "nom": "MASTER BLASTER",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 4,
+     "nom": "MOZAMBIQUE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    9,
+    10,
+    12,
+    11,
+    2,
+    1,
+    4
+   ],
+   "non_classes": [
+    {
+     "num": 3,
+     "nom": "MERCALINE",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 5,
+     "nom": "MISSILE RAFFLES",
+     "incident": "TOMBE"
+    },
+    {
+     "num": 6,
+     "nom": "MASKA D'AIRY",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 7,
+     "nom": "MA BELLE D'OR",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [
     {
      "num": 8,
@@ -1539,21 +1611,38 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/30112026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-11-30T13:30:27Z",
+    "definitive_depuis_utc": "2026-11-30T13:30:27Z",
+    "verifiee_le_utc": "2026-11-30T13:30:27Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-11-30T13:30:27Z",
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-11-30T13:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       9,
+       10,
+       12,
+       11,
+       2,
+       1,
+       4
+      ]
+     }
+    ]
    }
   },
   {
@@ -1567,9 +1656,9 @@
     "libelle": "PRIX BARON GEOFFROY DE WALDNER",
     "discipline": "OBSTACLE_HAIE",
     "distance_m": 3550,
-    "heure_depart_utc": "2026-11-30T13:47:00Z",
+    "heure_depart_utc": "2026-11-30T13:51:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "13:47 GMT (14:47 Paris)",
+    "heure_depart_affichee": "13:51 GMT (14:51 Paris)",
     "partants_declares": 11,
     "partants_actifs": 11
    },
@@ -2373,7 +2462,7 @@
     "verifiee_le_utc": "2026-11-30T11:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:30:26Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -2612,7 +2701,7 @@
     "verifiee_le_utc": "2026-11-30T12:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:00:27Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2860,7 +2949,7 @@
     "verifiee_le_utc": "2026-11-30T12:36:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:36:22Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -3089,7 +3178,7 @@
     "verifiee_le_utc": "2026-11-30T13:00:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:06:23Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -3147,11 +3236,11 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -3183,6 +3272,48 @@
      "num": 10,
      "nom": "MAGIC DE VAUVILLE",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 15,
+     "nom": "MEDEE DU VIVIER",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 8,
+     "nom": "MALICE DU GERS",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 9,
+     "nom": "MY JIBAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 5,
+     "nom": "MAJOR AR CARAC",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 6,
+     "nom": "MIGOVE DU CHARME",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 11,
+     "nom": "MILOU DE TOUCHYVON",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 16,
+     "nom": "MISTER DU LOISIR",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -3190,7 +3321,14 @@
     12,
     7,
     14,
-    10
+    10,
+    15,
+    8,
+    9,
+    5,
+    6,
+    11,
+    16
    ],
    "non_classes": [
     {
@@ -3211,11 +3349,78 @@
     }
    ],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "2": 16.4
+    },
+    "simple_place": {
+     "2": 5.6,
+     "12": 2.0,
+     "7": 11.0
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "2-12",
+      "dividende_pour_1_eur": 25.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-12",
+      "dividende_pour_1_eur": 12.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-7",
+      "dividende_pour_1_eur": 60.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "12-7",
+      "dividende_pour_1_eur": 30.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-12",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-7",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-14",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "12-7",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "12-14",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-14",
+      "dividende_pour_1_eur": 9.7
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "2-12-7",
+      "dividende_pour_1_eur": 444.1
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "2-12-7-14",
+      "dividende_pour_1_eur": 29.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -3225,14 +3430,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-11-30T13:21:21Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-11-30T13:30:27Z",
+    "verifiee_le_utc": "2026-11-30T13:30:27Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-11-30T13:21:21Z",
-    "derniere_verification_utc": "2026-11-30T13:21:21Z"
+    "derniere_modification_utc": "2026-11-30T13:30:27Z",
+    "derniere_verification_utc": "2026-11-30T13:30:27Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -3247,6 +3452,27 @@
        7,
        14,
        10
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-11-30T13:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       2,
+       12,
+       7,
+       14,
+       10,
+       15,
+       8,
+       9,
+       5,
+       6,
+       11,
+       16
       ]
      }
     ]
@@ -3274,7 +3500,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
