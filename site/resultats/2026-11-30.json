@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "c1ac7ccc24a7e336ff782e01cece35d24b32e1e9",
-  "run_id": "46407551222",
+  "commit": "0247b56b9f55d5f0119ca37166c24e1dd9a426e2",
+  "run_id": "46408500889",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-30",
- "genere_le_utc": "2026-11-30T11:18:34Z",
+ "genere_le_utc": "2026-11-30T11:25:13Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 31,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 30,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "7144d69782391c3d796b192160d3bb868149ab584ecc80087e9ff76437fec7b0",
+ "empreinte_sha256": "f2396cab84cfc416a52ebf26000072aeb443e7545f62ac1d1a9aaa18d37c5296",
  "courses": [
   {
    "course_id": "R1C1_30112026_VINCENNES",
@@ -587,7 +587,7 @@
     "verifiee_le_utc": "2026-11-30T11:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:06:19Z",
-    "derniere_verification_utc": "2026-11-30T11:15:28Z"
+    "derniere_verification_utc": "2026-11-30T11:21:19Z"
    },
    "correction": {
     "version": 2,
@@ -647,7 +647,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "CHEVAUX_ENTRENT_EN_PISTE"
    },
    "classement": [],
    "arrivee": [],
@@ -1492,15 +1492,71 @@
     "partants_actifs": 13
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 4,
+     "nom": "NYMPHE QUICK",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 8,
+     "nom": "NIRVANA D'HELIOS",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 12,
+     "nom": "NEYMAR DU POTO",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 3,
+     "nom": "NO TIME TO DIE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    4,
+    8,
+    12,
+    3
+   ],
+   "non_classes": [
+    {
+     "num": 1,
+     "nom": "NUMERO DU VAU",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 5,
+     "nom": "NEO MATCH",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 7,
+     "nom": "NARALIA",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 9,
+     "nom": "NOBLESSE PERRIERE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 10,
+     "nom": "NANARD AU VENT",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1512,21 +1568,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/30112026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-11-30T11:21:19Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-11-30T11:21:19Z",
+    "derniere_verification_utc": "2026-11-30T11:21:19Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-11-30T11:21:19Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       8,
+       12,
+       3
+      ]
+     }
+    ]
    }
   },
   {
