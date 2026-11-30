@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "4cbdfd20fd5dd7d89eed82d2581fc5171d6ec9ea",
-  "run_id": "46449281762",
+  "commit": "77de596da9afa935a3b34a71aae2e6e20bb48d59",
+  "run_id": "46451024725",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-30",
- "genere_le_utc": "2026-11-30T15:25:21Z",
+ "genere_le_utc": "2026-11-30T15:32:32Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 12,
+  "EN_ATTENTE": 11,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 20,
+  "DEFINITIVE": 21,
   "ANNULEE": 0
  },
- "empreinte_sha256": "7430832a981821f1c008fda996f38feda003c5e78584fda8b950747607f1a99c",
+ "empreinte_sha256": "2bbb192011a1c8ecf9ea92510398788e11a91032f13b5d0926a43f4cf53892b3",
  "courses": [
   {
    "course_id": "R1C1_30112026_VINCENNES",
@@ -302,7 +302,7 @@
     "verifiee_le_utc": "2026-11-30T13:06:23Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:15:23Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -581,7 +581,7 @@
     "verifiee_le_utc": "2026-11-30T13:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:51:18Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -845,7 +845,7 @@
     "verifiee_le_utc": "2026-11-30T14:21:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T14:30:25Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 3,
@@ -1102,7 +1102,7 @@
     "verifiee_le_utc": "2026-11-30T15:00:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T15:00:35Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1161,41 +1161,158 @@
     "partants_actifs": 12
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 7,
+     "nom": "NAYA PIYA",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 10,
+     "nom": "NATIVITY QUICK",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 6,
+     "nom": "NIGHT DE REUX",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 9,
+     "nom": "NOOR DU CAMPUS",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    7,
+    10,
+    6,
+    9
+   ],
+   "non_classes": [
+    {
+     "num": 12,
+     "nom": "NONEKA",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "7": 2.4
+    },
+    "simple_place": {
+     "7": 1.4,
+     "10": 2.3,
+     "6": 2.4
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 10.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 4.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-6",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "10-6",
+      "dividende_pour_1_eur": 5.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-6",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-9",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "10-6",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "10-9",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-9",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "7-10-6",
+      "dividende_pour_1_eur": 22.0
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "7-10-6-9",
+      "dividende_pour_1_eur": 1.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/30112026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-11-30T15:30:27Z",
+    "definitive_depuis_utc": "2026-11-30T15:30:27Z",
+    "verifiee_le_utc": "2026-11-30T15:30:27Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-11-30T15:30:27Z",
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-11-30T15:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       7,
+       10,
+       6,
+       9
+      ]
+     }
+    ]
    }
   },
   {
@@ -1492,7 +1609,7 @@
     "verifiee_le_utc": "2026-11-30T11:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:06:19Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1702,7 +1819,7 @@
     "verifiee_le_utc": "2026-11-30T11:45:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:45:22Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1926,7 +2043,7 @@
     "verifiee_le_utc": "2026-11-30T12:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:15:25Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2099,7 +2216,7 @@
     "verifiee_le_utc": "2026-11-30T12:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:45:24Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2315,7 +2432,7 @@
     "verifiee_le_utc": "2026-11-30T13:30:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:30:27Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2530,7 +2647,7 @@
     "verifiee_le_utc": "2026-11-30T14:06:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T14:06:22Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -2760,7 +2877,7 @@
     "verifiee_le_utc": "2026-11-30T14:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T14:45:24Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -3002,7 +3119,7 @@
     "verifiee_le_utc": "2026-11-30T15:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T15:15:24Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -3671,7 +3788,7 @@
     "verifiee_le_utc": "2026-11-30T11:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:30:26Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -3910,7 +4027,7 @@
     "verifiee_le_utc": "2026-11-30T12:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:00:27Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -4158,7 +4275,7 @@
     "verifiee_le_utc": "2026-11-30T12:36:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T12:36:22Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -4387,7 +4504,7 @@
     "verifiee_le_utc": "2026-11-30T13:00:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:06:23Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -4643,7 +4760,7 @@
     "verifiee_le_utc": "2026-11-30T13:30:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T13:30:27Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -4887,7 +5004,7 @@
     "verifiee_le_utc": "2026-11-30T14:06:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T14:06:22Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -5132,7 +5249,7 @@
     "verifiee_le_utc": "2026-11-30T14:30:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T14:30:25Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -5371,7 +5488,7 @@
     "verifiee_le_utc": "2026-11-30T15:00:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T15:00:35Z",
-    "derniere_verification_utc": "2026-11-30T15:21:26Z"
+    "derniere_verification_utc": "2026-11-30T15:30:27Z"
    },
    "correction": {
     "version": 1,
