@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "0247b56b9f55d5f0119ca37166c24e1dd9a426e2",
-  "run_id": "46408500889",
+  "commit": "981354f4ad52947ba1f407eedd052167ee1f1523",
+  "run_id": "46409895088",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-30",
- "genere_le_utc": "2026-11-30T11:25:13Z",
+ "genere_le_utc": "2026-11-30T11:33:30Z",
  "nb_courses": 32,
  "compte_par_statut": {
   "EN_ATTENTE": 30,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 1,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 2,
   "ANNULEE": 0
  },
- "empreinte_sha256": "f2396cab84cfc416a52ebf26000072aeb443e7545f62ac1d1a9aaa18d37c5296",
+ "empreinte_sha256": "f62aea6f0e3923c105e46ed943ff85c330f3f80dc8d64f5646ff16e69297db04",
  "courses": [
   {
    "course_id": "R1C1_30112026_VINCENNES",
@@ -587,7 +587,7 @@
     "verifiee_le_utc": "2026-11-30T11:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-11-30T11:06:19Z",
-    "derniere_verification_utc": "2026-11-30T11:21:19Z"
+    "derniere_verification_utc": "2026-11-30T11:30:26Z"
    },
    "correction": {
     "version": 2,
@@ -647,7 +647,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "CHEVAUX_ENTRENT_EN_PISTE"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
@@ -1492,11 +1492,11 @@
     "partants_actifs": 13
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -1522,13 +1522,41 @@
      "num": 3,
      "nom": "NO TIME TO DIE",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 13,
+     "nom": "NINA DE LA COUDRE",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 6,
+     "nom": "NELSON SIBEY",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 11,
+     "nom": "NORIA BERRY",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 2,
+     "nom": "NOPORTO DE HOUELLE",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     4,
     8,
     12,
-    3
+    3,
+    13,
+    6,
+    11,
+    2
    ],
    "non_classes": [
     {
@@ -1573,14 +1601,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-11-30T11:21:19Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-11-30T11:30:26Z",
+    "verifiee_le_utc": "2026-11-30T11:30:26Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-11-30T11:21:19Z",
-    "derniere_verification_utc": "2026-11-30T11:21:19Z"
+    "derniere_modification_utc": "2026-11-30T11:30:26Z",
+    "derniere_verification_utc": "2026-11-30T11:30:26Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -1594,6 +1622,23 @@
        8,
        12,
        3
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-11-30T11:30:26Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       8,
+       12,
+       3,
+       13,
+       6,
+       11,
+       2
       ]
      }
     ]
@@ -1621,7 +1666,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
