@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "4de2440b7124d3b7eb66fac53e931d0ae5be441f",
-  "run_id": "46405172872",
+  "commit": "431fef98cb497a3918453a3031001b84f5c9327f",
+  "run_id": "46406114289",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-11-30",
- "genere_le_utc": "2026-11-30T11:03:33Z",
+ "genere_le_utc": "2026-11-30T11:09:22Z",
  "nb_courses": 32,
  "compte_par_statut": {
   "EN_ATTENTE": 31,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 0,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "21bc20ab0b2b1644ca3448b3c3c7f4b3f5affb2d6215b6ca6a0dacc6872f8766",
+ "empreinte_sha256": "4d024efbcf87ec1a3bde9e6f0e21247a3242be2a7e681a67a9bcbab1b74553c7",
  "courses": [
   {
    "course_id": "R1C1_30112026_VINCENNES",
@@ -486,11 +486,11 @@
     "partants_actifs": 7
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -516,22 +516,64 @@
      "num": 3,
      "nom": "NINJA ROYAL",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 6,
+     "nom": "KELLY CHIRON",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 4,
+     "nom": "TACTICIEN",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 7,
+     "nom": "PAR ICI LA MONNAIE",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     2,
     5,
     1,
-    3
+    3,
+    6,
+    4,
+    7
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "2": 3.2
+    },
+    "simple_place": {
+     "2": 2.0,
+     "5": 3.1
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_ORDRE",
+      "combinaison": "2-5",
+      "dividende_pour_1_eur": 22.6
+     },
+     {
+      "type_pari": "TRIO_ORDRE",
+      "combinaison": "2-5-1",
+      "dividende_pour_1_eur": 100.9
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "2-5-1-3",
+      "dividende_pour_1_eur": 155.1
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -541,14 +583,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-11-30T11:00:27Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-11-30T11:06:19Z",
+    "verifiee_le_utc": "2026-11-30T11:06:19Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-11-30T11:00:27Z",
-    "derniere_verification_utc": "2026-11-30T11:00:27Z"
+    "derniere_modification_utc": "2026-11-30T11:06:19Z",
+    "derniere_verification_utc": "2026-11-30T11:06:19Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -562,6 +604,22 @@
        5,
        1,
        3
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-11-30T11:06:19Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       2,
+       5,
+       1,
+       3,
+       6,
+       4,
+       7
       ]
      }
     ]
@@ -589,7 +647,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
