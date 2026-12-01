@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "a57bd198323938dfe900ce7071c50c9e4b846e40",
-  "run_id": "46632138033",
+  "commit": "61285c0dd6635822cde5a5b6b7a34a3a55408272",
+  "run_id": "46633129179",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-01",
- "genere_le_utc": "2026-12-01T11:04:23Z",
+ "genere_le_utc": "2026-12-01T11:10:19Z",
  "nb_courses": 23,
  "compte_par_statut": {
-  "EN_ATTENTE": 23,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 22,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 0,
   "ANNULEE": 0
  },
- "empreinte_sha256": "32947f7a60c08258fc582892db076b7042aabfd65198385613f5f264861624b2",
+ "empreinte_sha256": "5e09c4ae68a8a8a019c32e0b494523306220cdf10262452a6279a6c1fa37f70f",
  "courses": [
   {
    "course_id": "R1C1_01122026_VINCENNES",
@@ -481,14 +481,44 @@
     "partants_actifs": 8
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "DINGSON",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 4,
+     "nom": "OLYMPIC BERE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 8,
+     "nom": "KITTEN'S PRIDE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 5,
+     "nom": "WILD BEAUTY",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    4,
+    8,
+    5
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -501,21 +531,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/01122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-01T11:06:21Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-01T11:06:21Z",
+    "derniere_verification_utc": "2026-12-01T11:06:21Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-01T11:06:21Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       4,
+       8,
+       5
+      ]
+     }
+    ]
    }
   },
   {
@@ -529,9 +573,9 @@
     "libelle": "PRIX DE LIMONEST",
     "discipline": "PLAT",
     "distance_m": 1800,
-    "heure_depart_utc": "2026-12-01T11:23:00Z",
+    "heure_depart_utc": "2026-12-01T11:28:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "11:23 GMT (12:23 Paris)",
+    "heure_depart_affichee": "11:28 GMT (12:28 Paris)",
     "partants_declares": 10,
     "partants_actifs": 10
    },
