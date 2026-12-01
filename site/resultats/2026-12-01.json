@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "de8933c3eb1040507af93cf9d86be8b27203eb4c",
-  "run_id": "46654348939",
+  "commit": "7f4be301db65692e3f6277ba5de1338961e657d3",
+  "run_id": "46655392092",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-01",
- "genere_le_utc": "2026-12-01T13:18:04Z",
+ "genere_le_utc": "2026-12-01T13:24:29Z",
  "nb_courses": 23,
  "compte_par_statut": {
-  "EN_ATTENTE": 18,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 17,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 5,
   "ANNULEE": 0
  },
- "empreinte_sha256": "052dd315064429ffad746721e1c5a2527091d4f9afa62baca667a491e8517161",
+ "empreinte_sha256": "5c41fd43fa07d4e1d19152a106ae3a5ed97edb470deac32a30e3067ad3425f8c",
  "courses": [
   {
    "course_id": "R1C1_01122026_VINCENNES",
@@ -341,7 +341,7 @@
     "verifiee_le_utc": "2026-12-01T13:15:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-01T13:15:34Z",
-    "derniere_verification_utc": "2026-12-01T13:15:34Z"
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
     "version": 2,
@@ -397,9 +397,9 @@
     "libelle": "PRIX DE GRABELS",
     "discipline": "TROT_MONTE",
     "distance_m": 2200,
-    "heure_depart_utc": "2026-12-01T13:30:00Z",
+    "heure_depart_utc": "2026-12-01T13:32:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "13:30 GMT (14:30 Paris)",
+    "heure_depart_affichee": "13:32 GMT (14:32 Paris)",
     "partants_declares": 13,
     "partants_actifs": 13
    },
@@ -918,7 +918,7 @@
     "verifiee_le_utc": "2026-12-01T11:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-01T11:15:24Z",
-    "derniere_verification_utc": "2026-12-01T13:15:34Z"
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
     "version": 2,
@@ -1143,7 +1143,7 @@
     "verifiee_le_utc": "2026-12-01T11:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-01T11:45:24Z",
-    "derniere_verification_utc": "2026-12-01T13:15:34Z"
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
     "version": 2,
@@ -1321,7 +1321,7 @@
     "verifiee_le_utc": "2026-12-01T12:06:20Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-01T12:15:24Z",
-    "derniere_verification_utc": "2026-12-01T13:15:34Z"
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
     "version": 3,
@@ -1573,7 +1573,7 @@
     "verifiee_le_utc": "2026-12-01T12:45:23Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-01T12:45:23Z",
-    "derniere_verification_utc": "2026-12-01T13:15:34Z"
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
     "version": 2,
@@ -1634,14 +1634,44 @@
     "partants_actifs": 11
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 5,
+     "nom": "TROPA",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 7,
+     "nom": "MOUNTAIN BLUES",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 9,
+     "nom": "ARTOA",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 6,
+     "nom": "LE VICOMTE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    5,
+    7,
+    9,
+    6
+   ],
    "non_classes": [],
    "non_partants": [
     {
@@ -1663,21 +1693,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/01122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-01T13:21:25Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-01T13:21:25Z",
+    "derniere_verification_utc": "2026-12-01T13:21:25Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-01T13:21:25Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       7,
+       9,
+       6
+      ]
+     }
+    ]
    }
   },
   {
