@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "96a91b3ef67b21b93f77c5ca332a29873ac5fe00",
-  "run_id": "46867817544",
+  "commit": "d7410752bbf3101f4df580512ce679936219ee44",
+  "run_id": "46869324746",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-02",
- "genere_le_utc": "2026-12-02T11:09:38Z",
+ "genere_le_utc": "2026-12-02T11:18:30Z",
  "nb_courses": 23,
  "compte_par_statut": {
   "EN_ATTENTE": 22,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 0,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "19a8e153250792e4342b610c84067d6cf8aa0b187a53b70b3e31b51c9de15702",
+ "empreinte_sha256": "acda6c6cbc3f5c32f2ad2c1bc23ef67be6de0c03f7c443679af95c11266bde1e",
  "courses": [
   {
    "course_id": "R1C1_02122026_DEAUVILLE",
@@ -481,11 +481,11 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -517,6 +517,66 @@
      "num": 14,
      "nom": "SIR PATRICK",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 10,
+     "nom": "GRANOLA DE MARCE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 7,
+     "nom": "LIWOOD",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 13,
+     "nom": "NOBLE DE CHOEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 2,
+     "nom": "BORN TO DEFEAT",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 8,
+     "nom": "PRIMO VOLO",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 9,
+     "nom": "FORT KNOXS",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 11,
+     "nom": "NEPTUNE DU HUTREL",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 4,
+     "nom": "DEUX PONTS",
+     "dead_heat": false
+    },
+    {
+     "rang": 14,
+     "num": 3,
+     "nom": "CRYSTAL TONE",
+     "dead_heat": false
+    },
+    {
+     "rang": 15,
+     "num": 1,
+     "nom": "ZOUBIBOSS",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -524,7 +584,17 @@
     16,
     6,
     12,
-    14
+    14,
+    10,
+    7,
+    13,
+    2,
+    8,
+    9,
+    11,
+    4,
+    3,
+    1
    ],
    "non_classes": [
     {
@@ -535,11 +605,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "5": 2.1
+    },
+    "simple_place": {
+     "5": 1.5,
+     "16": 2.8,
+     "6": 2.2
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "5-16",
+      "dividende_pour_1_eur": 15.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-16",
+      "dividende_pour_1_eur": 6.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-6",
+      "dividende_pour_1_eur": 5.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "16-6",
+      "dividende_pour_1_eur": 7.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-16",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-6",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-12",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "16-6",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "16-12",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-12",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "5-16-6",
+      "dividende_pour_1_eur": 43.3
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "5-16-6-12",
+      "dividende_pour_1_eur": 14.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -549,14 +686,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-02T11:06:29Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-02T11:15:26Z",
+    "verifiee_le_utc": "2026-12-02T11:15:26Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-02T11:06:29Z",
-    "derniere_verification_utc": "2026-12-02T11:06:29Z"
+    "derniere_modification_utc": "2026-12-02T11:15:26Z",
+    "derniere_verification_utc": "2026-12-02T11:15:26Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -571,6 +708,30 @@
        6,
        12,
        14
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-02T11:15:26Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       16,
+       6,
+       12,
+       14,
+       10,
+       7,
+       13,
+       2,
+       8,
+       9,
+       11,
+       4,
+       3,
+       1
       ]
      }
     ]
@@ -587,9 +748,9 @@
     "libelle": "PRIX DU COL D'ALLOS",
     "discipline": "OBSTACLE_HAIE",
     "distance_m": 3500,
-    "heure_depart_utc": "2026-12-02T11:25:00Z",
+    "heure_depart_utc": "2026-12-02T11:28:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "11:25 GMT (12:25 Paris)",
+    "heure_depart_affichee": "11:28 GMT (12:28 Paris)",
     "partants_declares": 12,
     "partants_actifs": 12
    },
