@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "c8513a0357068047c9ae297c184d2ee67ec2d9ee",
-  "run_id": "46866809724",
+  "commit": "96a91b3ef67b21b93f77c5ca332a29873ac5fe00",
+  "run_id": "46867817544",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-02",
- "genere_le_utc": "2026-12-02T11:04:24Z",
+ "genere_le_utc": "2026-12-02T11:09:38Z",
  "nb_courses": 23,
  "compte_par_statut": {
-  "EN_ATTENTE": 23,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 22,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 0,
   "ANNULEE": 0
  },
- "empreinte_sha256": "6e236814a47916b032c5edc2883bbdf78cbec9a3fb6634c5a2dab6740029bf1b",
+ "empreinte_sha256": "19a8e153250792e4342b610c84067d6cf8aa0b187a53b70b3e31b51c9de15702",
  "courses": [
   {
    "course_id": "R1C1_02122026_DEAUVILLE",
@@ -481,15 +481,58 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 5,
+     "nom": "PERSUASIF",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 16,
+     "nom": "THE GOOD GAME",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 6,
+     "nom": "THE JUDGE'S MOON",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 12,
+     "nom": "D'OR ET DE RIEN",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 14,
+     "nom": "SIR PATRICK",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    5,
+    16,
+    6,
+    12,
+    14
+   ],
+   "non_classes": [
+    {
+     "num": 15,
+     "nom": "LIGHT OF MAHAL",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -501,21 +544,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-02T11:06:29Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-02T11:06:29Z",
+    "derniere_verification_utc": "2026-12-02T11:06:29Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-02T11:06:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       16,
+       6,
+       12,
+       14
+      ]
+     }
+    ]
    }
   },
   {
