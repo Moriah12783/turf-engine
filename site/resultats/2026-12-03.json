@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "9f10b987f052d740c32184f3d087ce1f943cae70",
-  "run_id": "47079125804",
+  "commit": "23ba609360bd8d6a8a28fd8514e9adbf62640e5b",
+  "run_id": "47081632093",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-03",
- "genere_le_utc": "2026-12-03T09:47:52Z",
+ "genere_le_utc": "2026-12-03T10:04:35Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 32,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 31,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 0,
   "ANNULEE": 0
  },
- "empreinte_sha256": "f5ab2dd41a84d483b78591ad7a24b4eaf59bf01f9a6428d31b81aef087e0c397",
+ "empreinte_sha256": "380267ede8e52c464426ee37f38b2ba7f4f6531f35ae3bb8d18970b11da3bfa9",
  "courses": [
   {
    "course_id": "R1C1_03122026_VINCENNES",
@@ -486,14 +486,44 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "JOKEYS_MONTENT_A_CHEVAL"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 1,
+     "nom": "DIYAKA",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 5,
+     "nom": "GAMINE DE TEILLEE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 8,
+     "nom": "JOSHUA GIRL",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 2,
+     "nom": "AUDACE DU MATHAN",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    1,
+    5,
+    8,
+    2
+   ],
    "non_classes": [],
    "non_partants": [
     {
@@ -511,21 +541,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/03122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-03T10:00:29Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-03T10:00:29Z",
+    "derniere_verification_utc": "2026-12-03T10:00:29Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-03T10:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       1,
+       5,
+       8,
+       2
+      ]
+     }
+    ]
    }
   },
   {
