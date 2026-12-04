@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "fd0128d5c51c022c616d0d0b757b3c14bc8c1e19",
-  "run_id": "47340452792",
+  "commit": "e1015599f1171f5de82ee15f56afbf9fec57b4cd",
+  "run_id": "47341912807",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-04",
- "genere_le_utc": "2026-12-04T13:09:02Z",
+ "genere_le_utc": "2026-12-04T13:19:03Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 24,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 23,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 8,
   "ANNULEE": 0
  },
- "empreinte_sha256": "c7b875dc9c4c3f6c86b57d16601d6899ae15d02630366ae1110e71480e934ede",
+ "empreinte_sha256": "3c01a300d17ef00fe3d6ae6b2de436d5617f822bd9304b9942238ea99cdf16c7",
  "courses": [
   {
    "course_id": "R1C1_04122026_VINCENNES",
@@ -679,7 +679,7 @@
     "verifiee_le_utc": "2026-12-04T10:35:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T10:35:35Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 1,
@@ -923,7 +923,7 @@
     "verifiee_le_utc": "2026-12-04T11:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:00:27Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 2,
@@ -1173,7 +1173,7 @@
     "verifiee_le_utc": "2026-12-04T11:46:02Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:46:02Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 1,
@@ -1456,7 +1456,7 @@
     "verifiee_le_utc": "2026-12-04T12:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:06:19Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 2,
@@ -1709,7 +1709,7 @@
     "verifiee_le_utc": "2026-12-04T12:45:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:45:35Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 2,
@@ -1769,15 +1769,63 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "LOLA DU MESNIL",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 17,
+     "nom": "LA TRINITE NEMO",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 18,
+     "nom": "L'ANGE DE BOUERE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 12,
+     "nom": "LALDO LOUZEEN",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 15,
+     "nom": "LEWIS D'ALEXIANE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    17,
+    18,
+    12,
+    15
+   ],
+   "non_classes": [
+    {
+     "num": 1,
+     "nom": "LAGOS",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 10,
+     "nom": "LE HAVRE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [
     {
      "num": 5,
@@ -1798,21 +1846,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/04122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-04T13:15:25Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-04T13:15:25Z",
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-04T13:15:25Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       17,
+       18,
+       12,
+       15
+      ]
+     }
+    ]
    }
   },
   {
@@ -2049,7 +2112,7 @@
     "verifiee_le_utc": "2026-12-04T11:46:02Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:46:02Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 1,
@@ -2216,7 +2279,7 @@
     "verifiee_le_utc": "2026-12-04T12:21:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:21:24Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 2,
@@ -2404,7 +2467,7 @@
     "verifiee_le_utc": "2026-12-04T13:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T13:00:27Z",
-    "derniere_verification_utc": "2026-12-04T13:06:30Z"
+    "derniere_verification_utc": "2026-12-04T13:15:25Z"
    },
    "correction": {
     "version": 2,
@@ -2466,7 +2529,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
    },
    "classement": [],
    "arrivee": [],
