@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "3b2ed9952133d1169220c201a570391cf0c089ec",
-  "run_id": "47337143066",
+  "commit": "6ef3489c2833abbb8f9c83ccbeb8925fc65f719f",
+  "run_id": "47338079189",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-04",
- "genere_le_utc": "2026-12-04T12:48:10Z",
+ "genere_le_utc": "2026-12-04T12:55:28Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 25,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 24,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 7,
   "ANNULEE": 0
  },
- "empreinte_sha256": "d918e22787d7fce0193db6acde86d4c190a5f38041967dc4c140223a45563bc6",
+ "empreinte_sha256": "85210945901b0704651f29f4855a987378cad3020f6593cc33c668b95ab6030b",
  "courses": [
   {
    "course_id": "R1C1_04122026_VINCENNES",
@@ -679,7 +679,7 @@
     "verifiee_le_utc": "2026-12-04T10:35:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T10:35:35Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 1,
@@ -923,7 +923,7 @@
     "verifiee_le_utc": "2026-12-04T11:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:00:27Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 2,
@@ -1173,7 +1173,7 @@
     "verifiee_le_utc": "2026-12-04T11:46:02Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:46:02Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 1,
@@ -1456,7 +1456,7 @@
     "verifiee_le_utc": "2026-12-04T12:06:19Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:06:19Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 2,
@@ -1709,7 +1709,7 @@
     "verifiee_le_utc": "2026-12-04T12:45:35Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:45:35Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 2,
@@ -2049,7 +2049,7 @@
     "verifiee_le_utc": "2026-12-04T11:46:02Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T11:46:02Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 1,
@@ -2216,7 +2216,7 @@
     "verifiee_le_utc": "2026-12-04T12:21:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-04T12:21:24Z",
-    "derniere_verification_utc": "2026-12-04T12:45:35Z"
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
     "version": 2,
@@ -2273,14 +2273,44 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 5,
+     "nom": "TIPERE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 4,
+     "nom": "EL LAGAR",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 3,
+     "nom": "SARWAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 8,
+     "nom": "GATSBY GO",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    5,
+    4,
+    3,
+    8
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -2293,21 +2323,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/04122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-04T12:51:21Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-04T12:51:21Z",
+    "derniere_verification_utc": "2026-12-04T12:51:21Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-04T12:51:21Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       4,
+       3,
+       8
+      ]
+     }
+    ]
    }
   },
   {
