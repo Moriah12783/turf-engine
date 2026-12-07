@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "08834d3e53d99e0701538ed0ebdc124b7e37aff2",
-  "run_id": "47820706397",
+  "commit": "ed34265d930b10ccb6afc936688471b9ba276071",
+  "run_id": "47823284987",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-07",
- "genere_le_utc": "2026-12-07T12:34:03Z",
+ "genere_le_utc": "2026-12-07T12:49:37Z",
  "nb_courses": 37,
  "compte_par_statut": {
-  "EN_ATTENTE": 33,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 32,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 4,
   "ANNULEE": 0
  },
- "empreinte_sha256": "ff63ce26f12fefae069e91757006db0e23bd00dc04a96a0c8140a79cf942bc90",
+ "empreinte_sha256": "73ddb6615f45795d2b5637e1dd7293eac37348f51f6a4c6a86184e96b103b4a8",
  "courses": [
   {
    "course_id": "R1C1_07122026_VINCENNES",
@@ -29,9 +29,9 @@
     "libelle": "PRIX LES MATHES-LA PALMYRE",
     "discipline": "TROT_ATTELE",
     "distance_m": 2700,
-    "heure_depart_utc": "2026-12-07T12:55:00Z",
+    "heure_depart_utc": "2026-12-07T12:57:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:55 GMT (13:55 Paris)",
+    "heure_depart_affichee": "12:57 GMT (13:57 Paris)",
     "partants_declares": 16,
     "partants_actifs": 16
    },
@@ -40,7 +40,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -587,7 +587,7 @@
     "verifiee_le_utc": "2026-12-07T11:15:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-07T11:15:26Z",
-    "derniere_verification_utc": "2026-12-07T12:30:27Z"
+    "derniere_verification_utc": "2026-12-07T12:45:24Z"
    },
    "correction": {
     "version": 2,
@@ -808,7 +808,7 @@
     "verifiee_le_utc": "2026-12-07T11:45:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-07T12:00:42Z",
-    "derniere_verification_utc": "2026-12-07T12:30:27Z"
+    "derniere_verification_utc": "2026-12-07T12:45:24Z"
    },
    "correction": {
     "version": 2,
@@ -1066,7 +1066,7 @@
     "verifiee_le_utc": "2026-12-07T12:15:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-07T12:15:26Z",
-    "derniere_verification_utc": "2026-12-07T12:30:27Z"
+    "derniere_verification_utc": "2026-12-07T12:45:24Z"
    },
    "correction": {
     "version": 1,
@@ -1112,19 +1112,72 @@
     "heure_depart_source": "PMU_HEUREDEPART",
     "heure_depart_affichee": "12:28 GMT (13:28 Paris)",
     "partants_declares": 15,
-    "partants_actifs": 15
+    "partants_actifs": 14
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
-   "non_partants": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 13,
+     "nom": "HUNTIQUE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 12,
+     "nom": "BAILADORA",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 6,
+     "nom": "SAHIMAA",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 15,
+     "nom": "GET LUCKY",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 11,
+     "nom": "PINACLE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    13,
+    12,
+    6,
+    15,
+    11
+   ],
+   "non_classes": [
+    {
+     "num": 1,
+     "nom": "ZARALADY",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 3,
+     "nom": "KENDELYA",
+     "incident": "ARRETE"
+    }
+   ],
+   "non_partants": [
+    {
+     "num": 5,
+     "nom": "BETTY ARGIAN"
+    }
+   ],
    "rapports": {
     "disponibles": false,
     "unite": "EUR pour 1 EUR de mise",
@@ -1135,21 +1188,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/07122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-07T12:45:24Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-07T12:45:24Z",
+    "derniere_verification_utc": "2026-12-07T12:45:24Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-07T12:45:24Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       13,
+       12,
+       6,
+       15,
+       11
+      ]
+     }
+    ]
    }
   },
   {
@@ -2350,7 +2418,7 @@
     "verifiee_le_utc": "2026-12-07T12:30:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-07T12:30:27Z",
-    "derniere_verification_utc": "2026-12-07T12:30:27Z"
+    "derniere_verification_utc": "2026-12-07T12:45:24Z"
    },
    "correction": {
     "version": 1,
@@ -2403,7 +2471,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
