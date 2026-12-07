@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "0cb061f34b6926bcda0583ba055520e8402572f8",
-  "run_id": "47805655584",
+  "commit": "47f151ef8ea63541f18f3c273666dfbd466f8fa8",
+  "run_id": "47808190392",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-07",
- "genere_le_utc": "2026-12-07T11:04:40Z",
+ "genere_le_utc": "2026-12-07T11:19:46Z",
  "nb_courses": 37,
  "compte_par_statut": {
   "EN_ATTENTE": 36,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 0,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "867141c144153bd600f1937eeef1d37e63398c91872e1846c4b27c55e769c732",
+ "empreinte_sha256": "7e1a4d4f67614e2f1c2be06c8bea79343d7d6f618fe8df95c3a03c43e43133ff",
  "courses": [
   {
    "course_id": "R1C1_07122026_VINCENNES",
@@ -490,11 +490,11 @@
     "partants_actifs": 6
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -520,13 +520,20 @@
      "num": 2,
      "nom": "BLEKOLINA",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 3,
+     "nom": "SOPRAN MENEGHINO",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     5,
     6,
     1,
-    2
+    2,
+    3
    ],
    "non_classes": [
     {
@@ -537,11 +544,32 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "5": 3.0
+    },
+    "simple_place": {
+     "5": 1.5,
+     "6": 1.2
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_ORDRE",
+      "combinaison": "5-6",
+      "dividende_pour_1_eur": 4.5
+     },
+     {
+      "type_pari": "TRIO_ORDRE",
+      "combinaison": "5-6-1",
+      "dividende_pour_1_eur": 19.1
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "5-6-1-2",
+      "dividende_pour_1_eur": 29.4
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -551,14 +579,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-07T11:00:26Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-07T11:15:26Z",
+    "verifiee_le_utc": "2026-12-07T11:15:26Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-07T11:00:26Z",
-    "derniere_verification_utc": "2026-12-07T11:00:26Z"
+    "derniere_modification_utc": "2026-12-07T11:15:26Z",
+    "derniere_verification_utc": "2026-12-07T11:15:26Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -572,6 +600,20 @@
        6,
        1,
        2
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-07T11:15:26Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       6,
+       1,
+       2,
+       3
       ]
      }
     ]
@@ -588,9 +630,9 @@
     "libelle": "PRIX GERARD PHILIPEAU",
     "discipline": "OBSTACLE_STEEPLE",
     "distance_m": 3800,
-    "heure_depart_utc": "2026-12-07T11:23:00Z",
+    "heure_depart_utc": "2026-12-07T11:25:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "11:23 GMT (12:23 Paris)",
+    "heure_depart_affichee": "11:25 GMT (12:25 Paris)",
     "partants_declares": 10,
     "partants_actifs": 10
    },
@@ -599,7 +641,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
