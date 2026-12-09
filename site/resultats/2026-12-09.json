@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "d2b30d56d87e69e5d6234766d01b577dde016c60",
-  "run_id": "48321558924",
+  "commit": "b3f5cb4378035fb5548031c69801b1e1e6160615",
+  "run_id": "48324580499",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-09",
- "genere_le_utc": "2026-12-09T14:19:52Z",
+ "genere_le_utc": "2026-12-09T14:32:52Z",
  "nb_courses": 24,
  "compte_par_statut": {
-  "EN_ATTENTE": 15,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 14,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 9,
   "ANNULEE": 0
  },
- "empreinte_sha256": "9a3c944bebb7cf8346d2b1acbae3a363396ab47af80dd7703b4a9cd36f4930e8",
+ "empreinte_sha256": "2f13c37b464bcb1d55e539445f3ca4bc9b43561e4571e80ed3e13810e87e49bc",
  "courses": [
   {
    "course_id": "R1C1_09122026_VINCENNES",
@@ -285,7 +285,7 @@
     "verifiee_le_utc": "2026-12-09T13:15:23Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T13:15:23Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -470,7 +470,7 @@
     "verifiee_le_utc": "2026-12-09T13:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T13:45:25Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -514,7 +514,7 @@
     "definitive": true,
     "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_DEFINITIVE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -540,13 +540,48 @@
      "num": 10,
      "nom": "MADEIRA",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 3,
+     "nom": "MIAMI DU CHATELET",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 9,
+     "nom": "MA BIMBO",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 2,
+     "nom": "MUZE DES BOIS",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 6,
+     "nom": "MISS COCO",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 5,
+     "nom": "MADONE DES RACQUES",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     8,
     4,
     7,
-    10
+    10,
+    3,
+    9,
+    2,
+    6,
+    5
    ],
    "non_classes": [
     {
@@ -562,11 +597,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "8": 4.6
+    },
+    "simple_place": {
+     "8": 2.1,
+     "4": 4.3,
+     "7": 2.4
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "8-4",
+      "dividende_pour_1_eur": 47.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "8-4",
+      "dividende_pour_1_eur": 13.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "8-7",
+      "dividende_pour_1_eur": 6.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-7",
+      "dividende_pour_1_eur": 12.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-4",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-7",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-10",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-7",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-10",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 4.9
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "8-4-7",
+      "dividende_pour_1_eur": 86.6
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "8-4-7-10",
+      "dividende_pour_1_eur": 148.5
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -579,11 +681,11 @@
     "definitive_depuis_utc": "2026-12-09T14:15:32Z",
     "verifiee_le_utc": "2026-12-09T14:15:32Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-09T14:15:32Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_modification_utc": "2026-12-09T14:30:27Z",
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -597,6 +699,24 @@
        4,
        7,
        10
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "COMPLETION",
+      "horodatage_utc": "2026-12-09T14:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       8,
+       4,
+       7,
+       10,
+       3,
+       9,
+       2,
+       6,
+       5
       ]
      }
     ]
@@ -1023,7 +1143,7 @@
     "verifiee_le_utc": "2026-12-09T11:00:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T11:15:29Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1282,7 +1402,7 @@
     "verifiee_le_utc": "2026-12-09T11:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T11:45:24Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1477,7 +1597,7 @@
     "verifiee_le_utc": "2026-12-09T12:15:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T12:15:32Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1672,7 +1792,7 @@
     "verifiee_le_utc": "2026-12-09T12:45:22Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T12:45:22Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1835,7 +1955,7 @@
     "verifiee_le_utc": "2026-12-09T13:30:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T13:30:32Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1976,7 +2096,7 @@
     "verifiee_le_utc": "2026-12-09T14:15:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T14:15:32Z",
-    "derniere_verification_utc": "2026-12-09T14:15:32Z"
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -2030,15 +2150,51 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 1,
+     "nom": "PROVOKATEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 9,
+     "nom": "SILAWAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 7,
+     "nom": "LA LETTRE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 3,
+     "nom": "METRONOMY",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    1,
+    9,
+    7,
+    3
+   ],
+   "non_classes": [
+    {
+     "num": 8,
+     "nom": "MAYRA DU PECOS",
+     "incident": "TOMBE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -2050,21 +2206,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-09T14:30:27Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-09T14:30:27Z",
+    "derniere_verification_utc": "2026-12-09T14:30:27Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-09T14:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       1,
+       9,
+       7,
+       3
+      ]
+     }
+    ]
    }
   },
   {
