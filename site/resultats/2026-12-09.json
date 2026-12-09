@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "0045c0c835799ce150c2258c6115df31d49b7922",
-  "run_id": "48297056536",
+  "commit": "169e7f006acd8c9a7d3c6c7c2a7c000d62c2d979",
+  "run_id": "48299634267",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-09",
- "genere_le_utc": "2026-12-09T12:03:15Z",
+ "genere_le_utc": "2026-12-09T12:19:46Z",
  "nb_courses": 24,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
+  "EN_ATTENTE": 21,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 2,
+  "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "1b2f1795e4974336b35ee938893189d18b5c33e5860c386605770492a6edc6f6",
+ "empreinte_sha256": "bff6dbb3e41fae7b0d9ff63c2e30ac61054810c89e25afec067cc1c932f84c17",
  "courses": [
   {
    "course_id": "R1C1_09122026_VINCENNES",
@@ -609,7 +609,7 @@
     "verifiee_le_utc": "2026-12-09T11:00:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T11:15:29Z",
-    "derniere_verification_utc": "2026-12-09T12:00:32Z"
+    "derniere_verification_utc": "2026-12-09T12:15:32Z"
    },
    "correction": {
     "version": 2,
@@ -868,7 +868,7 @@
     "verifiee_le_utc": "2026-12-09T11:45:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-09T11:45:24Z",
-    "derniere_verification_utc": "2026-12-09T12:00:32Z"
+    "derniere_verification_utc": "2026-12-09T12:15:32Z"
    },
    "correction": {
     "version": 2,
@@ -933,41 +933,160 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 6,
+     "nom": "ILLICO",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 3,
+     "nom": "HARD ROC DE KERSER",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 5,
+     "nom": "JOB D'ETE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 9,
+     "nom": "JOLIEDEXE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 8,
+     "nom": "FRAGA HAS",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 7,
+     "nom": "JARGAUDER",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 2,
+     "nom": "RISKMAN",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 4,
+     "nom": "KARRE D'AS",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    6,
+    3,
+    5,
+    9,
+    8,
+    7,
+    2,
+    4
+   ],
+   "non_classes": [
+    {
+     "num": 1,
+     "nom": "IRUNDO",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "6": 8.3
+    },
+    "simple_place": {
+     "6": 2.9,
+     "3": 4.1,
+     "5": 3.9
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "6-3",
+      "dividende_pour_1_eur": 47.0
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-3",
+      "dividende_pour_1_eur": 14.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-5",
+      "dividende_pour_1_eur": 13.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "3-5",
+      "dividende_pour_1_eur": 13.8
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "6-3-5",
+      "dividende_pour_1_eur": 108.6
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "6-3-5-9",
+      "dividende_pour_1_eur": 4354.1
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-09T12:15:32Z",
+    "definitive_depuis_utc": "2026-12-09T12:15:32Z",
+    "verifiee_le_utc": "2026-12-09T12:15:32Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-09T12:15:32Z",
+    "derniere_verification_utc": "2026-12-09T12:15:32Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-09T12:15:32Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       6,
+       3,
+       5,
+       9,
+       8,
+       7,
+       2,
+       4
+      ]
+     }
+    ]
    }
   },
   {
@@ -981,9 +1100,9 @@
     "libelle": "PRIX D'HASTINGUES",
     "discipline": "OBSTACLE_HAIE",
     "distance_m": 3500,
-    "heure_depart_utc": "2026-12-09T12:27:00Z",
+    "heure_depart_utc": "2026-12-09T12:29:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:27 GMT (13:27 Paris)",
+    "heure_depart_affichee": "12:29 GMT (13:29 Paris)",
     "partants_declares": 9,
     "partants_actifs": 8
    },
@@ -992,7 +1111,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
