@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "111d3db9615372829007e240239977350c9a743e",
-  "run_id": "48284333613",
+  "commit": "bedebed0bce2dfc35122e8c796d9f199fb885f43",
+  "run_id": "48286858599",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-09",
- "genere_le_utc": "2026-12-09T10:49:46Z",
+ "genere_le_utc": "2026-12-09T11:03:15Z",
  "nb_courses": 24,
  "compte_par_statut": {
-  "EN_ATTENTE": 24,
+  "EN_ATTENTE": 23,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "8b97c452606fe12bfa7d21049832a150c61a5e589b67cab25e7df2cf7a07c6ad",
+ "empreinte_sha256": "eb3ff547f971145aae42a1c26f12112e4c2506da402f7bffb2dcad0533900dd1",
  "courses": [
   {
    "course_id": "R1C1_09122026_VINCENNES",
@@ -486,15 +486,51 @@
     "partants_actifs": 8
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "KATARAKT",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 1,
+     "nom": "NINJA D'AUBRELLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 8,
+     "nom": "NO LIMIT DU SEUIL",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 6,
+     "nom": "NAUTILUS DU BANCO",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    1,
+    8,
+    6
+   ],
+   "non_classes": [
+    {
+     "num": 4,
+     "nom": "ROSES NIRVANA",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -506,21 +542,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/09122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-09T11:00:34Z",
+    "definitive_depuis_utc": "2026-12-09T11:00:34Z",
+    "verifiee_le_utc": "2026-12-09T11:00:34Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-09T11:00:34Z",
+    "derniere_verification_utc": "2026-12-09T11:00:34Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-09T11:00:34Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       1,
+       8,
+       6
+      ]
+     }
+    ]
    }
   },
   {
