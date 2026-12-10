@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "b8bfbe7b8fc388332076df0f07e1f9645e8b748f",
-  "run_id": "48554178842",
+  "commit": "12336ab1c07563ff29b43d7b06432f4afe1fe2fd",
+  "run_id": "48556953731",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-10",
- "genere_le_utc": "2026-12-10T13:19:06Z",
+ "genere_le_utc": "2026-12-10T13:34:48Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 21,
+  "EN_ATTENTE": 20,
   "PROVISOIRE": 1,
-  "DEFINITIVE": 10,
+  "DEFINITIVE": 11,
   "ANNULEE": 0
  },
- "empreinte_sha256": "0ff5406f6bb5366573e8a789b63f4a60cf7b8644c9212c4e90657fe387495ebe",
+ "empreinte_sha256": "ecf04637ba053a2dc46d0b5a8dbd19444babb2176b6368a286da4fa262b5e5b3",
  "courses": [
   {
    "course_id": "R1C1_10122026_VINCENNES",
@@ -36,11 +36,11 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -72,6 +72,66 @@
      "num": 12,
      "nom": "PHANTOM EXPRESS",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 13,
+     "nom": "KARAMBAR",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 5,
+     "nom": "HORATIUS D'ELA",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 15,
+     "nom": "RIKITA JP",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 1,
+     "nom": "INDUS VAL",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 6,
+     "nom": "JANGO VICI",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 16,
+     "nom": "JONGLEUSE DE LUNE",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 2,
+     "nom": "INVICTUS MADIBA",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 3,
+     "nom": "JILORD VIVA",
+     "dead_heat": false
+    },
+    {
+     "rang": 14,
+     "num": 4,
+     "nom": "IBIZA BELLA",
+     "dead_heat": false
+    },
+    {
+     "rang": 15,
+     "num": 14,
+     "nom": "IRON DU GERS",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -79,7 +139,17 @@
     8,
     7,
     10,
-    12
+    12,
+    13,
+    5,
+    15,
+    1,
+    6,
+    16,
+    2,
+    3,
+    4,
+    14
    ],
    "non_classes": [
     {
@@ -90,11 +160,123 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "9": 5.6
+    },
+    "simple_place": {
+     "9": 2.2,
+     "8": 5.6,
+     "7": 4.4
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "9-8",
+      "dividende_pour_1_eur": 70.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-8",
+      "dividende_pour_1_eur": 20.0
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-7",
+      "dividende_pour_1_eur": 14.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "8-7",
+      "dividende_pour_1_eur": 23.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-8",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-7",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-10",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-7",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-10",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-10",
+      "dividende_pour_1_eur": 7.5
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "9-8-7-10",
+      "dividende_pour_1_eur": 4.8
+     },
+     {
+      "type_pari": "TIERCE",
+      "combinaison": "9-8-7",
+      "dividende_pour_1_eur": 76.1
+     },
+     {
+      "type_pari": "QUARTE_PLUS",
+      "combinaison": "9-8-7-10",
+      "dividende_pour_1_eur": 83.1
+     },
+     {
+      "type_pari": "QUARTE_PLUS",
+      "combinaison": "9-8-7",
+      "dividende_pour_1_eur": 16.5
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-8-7-10-12",
+      "dividende_pour_1_eur": 45.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-8-7-10",
+      "dividende_pour_1_eur": 2.3
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-8-7-12",
+      "dividende_pour_1_eur": 2.3
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-8-10-12",
+      "dividende_pour_1_eur": 2.3
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-7-10-12",
+      "dividende_pour_1_eur": 2.3
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "8-7-10-12",
+      "dividende_pour_1_eur": 2.3
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "9-8-7",
+      "dividende_pour_1_eur": 2.1
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -104,14 +286,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-10T13:15:26Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-10T13:30:27Z",
+    "verifiee_le_utc": "2026-12-10T13:30:27Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-10T13:15:26Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_modification_utc": "2026-12-10T13:30:27Z",
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -126,6 +308,30 @@
        7,
        10,
        12
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-10T13:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       9,
+       8,
+       7,
+       10,
+       12,
+       13,
+       5,
+       15,
+       1,
+       6,
+       16,
+       2,
+       3,
+       4,
+       14
       ]
      }
     ]
@@ -728,7 +934,7 @@
     "verifiee_le_utc": "2026-12-10T10:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T10:15:24Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -953,7 +1159,7 @@
     "verifiee_le_utc": "2026-12-10T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T10:45:25Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1163,7 +1369,7 @@
     "verifiee_le_utc": "2026-12-10T11:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T11:15:24Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1381,7 +1587,7 @@
     "verifiee_le_utc": "2026-12-10T12:00:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T12:00:25Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1663,7 +1869,7 @@
     "verifiee_le_utc": "2026-12-10T12:30:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T12:30:27Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -1870,7 +2076,7 @@
     "verifiee_le_utc": "2026-12-10T13:15:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T13:15:26Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -1930,7 +2136,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
@@ -2137,7 +2343,7 @@
     "verifiee_le_utc": "2026-12-10T11:00:45Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T11:00:45Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2311,7 +2517,7 @@
     "verifiee_le_utc": "2026-12-10T11:30:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T11:30:24Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2450,7 +2656,7 @@
     "verifiee_le_utc": "2026-12-10T12:15:33Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T12:15:33Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 2,
@@ -2687,7 +2893,7 @@
     "verifiee_le_utc": "2026-12-10T12:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-10T12:45:26Z",
-    "derniere_verification_utc": "2026-12-10T13:15:26Z"
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
     "version": 1,
@@ -2735,14 +2941,51 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "CHEVAUX_ENTRENT_EN_PISTE"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 1,
+     "nom": "TATOO",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 6,
+     "nom": "KARKHOV",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 2,
+     "nom": "PACO",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 9,
+     "nom": "MAGURO",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 15,
+     "nom": "PADDY WHITE HEART",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    1,
+    6,
+    2,
+    9,
+    15
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -2755,21 +2998,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/10122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-10T13:30:27Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-10T13:30:27Z",
+    "derniere_verification_utc": "2026-12-10T13:30:27Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-10T13:30:27Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       1,
+       6,
+       2,
+       9,
+       15
+      ]
+     }
+    ]
    }
   },
   {
