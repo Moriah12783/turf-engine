@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "7a227e419d2a06d0e37fd1edb8dba7fc6716eaef",
-  "run_id": "48828479730",
+  "commit": "722457182f8ffb4862d105fdab976868f19cb80e",
+  "run_id": "48831278207",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-11",
- "genere_le_utc": "2026-12-11T16:49:56Z",
+ "genere_le_utc": "2026-12-11T17:03:50Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 9,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 8,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 23,
   "ANNULEE": 0
  },
- "empreinte_sha256": "863bd0b215c9f5354b1db4ac7774084330a4807c1425d807dab805808b47c803",
+ "empreinte_sha256": "fbd906228ab31703982278cf136717de67d22c5b389a0b0c5b30b06830e6f808",
  "courses": [
   {
    "course_id": "R1C1_11122026_DEAUVILLE",
@@ -286,7 +286,7 @@
     "verifiee_le_utc": "2026-12-11T15:30:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T15:30:30Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -560,7 +560,7 @@
     "verifiee_le_utc": "2026-12-11T16:00:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T16:00:32Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -836,7 +836,7 @@
     "verifiee_le_utc": "2026-12-11T16:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T16:45:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -902,14 +902,51 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "CHEVAUX_ENTRENT_EN_PISTE"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 13,
+     "nom": "AMBROSIA DE VAIGE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 8,
+     "nom": "HELLO MASTER",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 16,
+     "nom": "SENA IULIA",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 3,
+     "nom": "YOHIO",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 1,
+     "nom": "THIBERVILLE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    13,
+    8,
+    16,
+    3,
+    1
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -922,21 +959,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-11T17:00:32Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-11T17:00:32Z",
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-11T17:00:32Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       13,
+       8,
+       16,
+       3,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -1278,7 +1330,7 @@
     "verifiee_le_utc": "2026-12-11T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T10:45:25Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -1444,7 +1496,7 @@
     "verifiee_le_utc": "2026-12-11T11:30:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T11:30:25Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -1621,7 +1673,7 @@
     "verifiee_le_utc": "2026-12-11T12:00:39Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T12:00:39Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -1804,7 +1856,7 @@
     "verifiee_le_utc": "2026-12-11T12:30:33Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T12:30:33Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -2061,7 +2113,7 @@
     "verifiee_le_utc": "2026-12-11T13:00:38Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T13:00:38Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -2233,7 +2285,7 @@
     "verifiee_le_utc": "2026-12-11T13:30:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T13:45:35Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -2473,7 +2525,7 @@
     "verifiee_le_utc": "2026-12-11T14:15:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T14:15:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -2726,7 +2778,7 @@
     "verifiee_le_utc": "2026-12-11T14:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T14:45:25Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -2972,7 +3024,7 @@
     "verifiee_le_utc": "2026-12-11T10:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T10:30:26Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -3255,7 +3307,7 @@
     "verifiee_le_utc": "2026-12-11T11:00:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T11:00:28Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -3546,7 +3598,7 @@
     "verifiee_le_utc": "2026-12-11T11:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T11:45:26Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -3808,7 +3860,7 @@
     "verifiee_le_utc": "2026-12-11T12:15:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T12:15:26Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -4064,7 +4116,7 @@
     "verifiee_le_utc": "2026-12-11T12:45:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T12:45:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -4314,7 +4366,7 @@
     "verifiee_le_utc": "2026-12-11T13:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T13:15:25Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -4571,7 +4623,7 @@
     "verifiee_le_utc": "2026-12-11T14:00:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T14:00:29Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -4848,7 +4900,7 @@
     "verifiee_le_utc": "2026-12-11T14:30:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T14:30:24Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -5101,7 +5153,7 @@
     "verifiee_le_utc": "2026-12-11T15:00:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T15:00:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -5394,7 +5446,7 @@
     "verifiee_le_utc": "2026-12-11T15:45:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T15:45:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 2,
@@ -5666,7 +5718,7 @@
     "verifiee_le_utc": "2026-12-11T16:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T16:15:24Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
     "version": 1,
@@ -5721,7 +5773,7 @@
     "definitive": true,
     "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_DEFINITIVE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -5753,6 +5805,54 @@
      "num": 16,
      "nom": "LOU D'ECROVILLE",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 14,
+     "nom": "LAGUNA SECA",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 7,
+     "nom": "LAMYA DES LANDES",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 10,
+     "nom": "LADY DE RICO",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 1,
+     "nom": "LANIA DU MESLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 3,
+     "nom": "LIO DU MESNIL",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 8,
+     "nom": "LUEUR DES LANDES",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 11,
+     "nom": "LEGENDE DEL PHEDO",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 12,
+     "nom": "LOUISIANE KERYVON",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -5760,7 +5860,15 @@
     15,
     4,
     6,
-    16
+    16,
+    14,
+    7,
+    10,
+    1,
+    3,
+    8,
+    11,
+    12
    ],
    "non_classes": [
     {
@@ -5824,11 +5932,11 @@
     "definitive_depuis_utc": "2026-12-11T16:45:27Z",
     "verifiee_le_utc": "2026-12-11T16:45:27Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-11T16:45:27Z",
-    "derniere_verification_utc": "2026-12-11T16:45:27Z"
+    "derniere_modification_utc": "2026-12-11T17:00:32Z",
+    "derniere_verification_utc": "2026-12-11T17:00:32Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -5843,6 +5951,28 @@
        4,
        6,
        16
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "COMPLETION",
+      "horodatage_utc": "2026-12-11T17:00:32Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       9,
+       15,
+       4,
+       6,
+       16,
+       14,
+       7,
+       10,
+       1,
+       3,
+       8,
+       11,
+       12
       ]
      }
     ]
@@ -5870,7 +6000,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
