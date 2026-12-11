@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "c4ef8db3ba5b604c26c23e893e013852e138d3ca",
-  "run_id": "48761832871",
+  "commit": "9b1735c940f56e3a7e95c4eeec80c9be738d70aa",
+  "run_id": "48764209162",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-11",
- "genere_le_utc": "2026-12-11T10:18:17Z",
+ "genere_le_utc": "2026-12-11T10:33:48Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 32,
+  "EN_ATTENTE": 31,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "19c493a7ceb1d7b7bbc490223568652174e35d4f11a514c5cf6dce2e7bb6390e",
+ "empreinte_sha256": "fa49e0deef4fe03b529a742050afcc798fe6117f30aa68e85dd414988513c3d1",
  "courses": [
   {
    "course_id": "R1C1_11122026_DEAUVILLE",
@@ -485,7 +485,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
    },
    "classement": [],
    "arrivee": [],
@@ -930,41 +930,235 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "KERIDO D'ALOUETTE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 4,
+     "nom": "KENAVO TUILERIE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 11,
+     "nom": "KILLY D'IRATY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 7,
+     "nom": "KENAVO PAROYO",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 6,
+     "nom": "KAPORAL GAME",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "KOLORADO",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 14,
+     "nom": "KALIE PRIMO",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 1,
+     "nom": "KING SUN DRALIAM",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 13,
+     "nom": "KELBELLE MOIRE",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 12,
+     "nom": "KADOR DU RABUTIN",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 10,
+     "nom": "KALINE DJOB",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 15,
+     "nom": "KAPRICE D'EVAILLES",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 9,
+     "nom": "KASSKOU CLEMAXELLE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    4,
+    11,
+    7,
+    6,
+    8,
+    14,
+    1,
+    13,
+    12,
+    10,
+    15,
+    9
+   ],
+   "non_classes": [
+    {
+     "num": 2,
+     "nom": "KRISTOBAL",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 5,
+     "nom": "KOKTAIL LUDOIS",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "3": 2.0
+    },
+    "simple_place": {
+     "3": 1.4,
+     "4": 2.2,
+     "11": 4.3
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "3-4",
+      "dividende_pour_1_eur": 5.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "3-4",
+      "dividende_pour_1_eur": 3.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "3-11",
+      "dividende_pour_1_eur": 8.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-11",
+      "dividende_pour_1_eur": 12.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "3-4",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "3-11",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "3-7",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-11",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-7",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-7",
+      "dividende_pour_1_eur": 3.2
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "3-4-11",
+      "dividende_pour_1_eur": 40.2
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "3-4-11-7",
+      "dividende_pour_1_eur": 3.0
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-11T10:30:26Z",
+    "definitive_depuis_utc": "2026-12-11T10:30:26Z",
+    "verifiee_le_utc": "2026-12-11T10:30:26Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-11T10:30:26Z",
+    "derniere_verification_utc": "2026-12-11T10:30:26Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-11T10:30:26Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       4,
+       11,
+       7,
+       6,
+       8,
+       14,
+       1,
+       13,
+       12,
+       10,
+       15,
+       9
+      ]
+     }
+    ]
    }
   },
   {
@@ -989,7 +1183,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
