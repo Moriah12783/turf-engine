@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "671330ae2eb622cc3e8bdee981abe6591b6f240e",
-  "run_id": "48766614829",
+  "commit": "0e81a8eccc2652bbda2058e693f180768e7e8852",
+  "run_id": "48768878918",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-11",
- "genere_le_utc": "2026-12-11T10:48:58Z",
+ "genere_le_utc": "2026-12-11T11:03:52Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 30,
+  "EN_ATTENTE": 29,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 2,
+  "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "65cc630fccc7bc78aebb68331cffb33c20c69877113ac4c789c89fb069e56fb7",
+ "empreinte_sha256": "aebd76095d514102874f2670e87eacf393f0444463792402ea63ff49b5fd904f",
  "courses": [
   {
    "course_id": "R1C1_11122026_DEAUVILLE",
@@ -582,7 +582,7 @@
     "verifiee_le_utc": "2026-12-11T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T10:45:25Z",
-    "derniere_verification_utc": "2026-12-11T10:45:25Z"
+    "derniere_verification_utc": "2026-12-11T11:00:28Z"
    },
    "correction": {
     "version": 1,
@@ -629,7 +629,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -1219,7 +1219,7 @@
     "verifiee_le_utc": "2026-12-11T10:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-11T10:30:26Z",
-    "derniere_verification_utc": "2026-12-11T10:45:25Z"
+    "derniere_verification_utc": "2026-12-11T11:00:28Z"
    },
    "correction": {
     "version": 1,
@@ -1268,15 +1268,103 @@
     "partants_actifs": 13
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 14,
+     "nom": "MALO D'AVEL",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 8,
+     "nom": "MISTRAL DEL PHEDO",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 11,
+     "nom": "MAGALIE DU DOLLAR",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 13,
+     "nom": "MISS BELLEVUE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 5,
+     "nom": "MEVOILA VIVANCIERE",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 3,
+     "nom": "MINOS DE LA VALLEE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 10,
+     "nom": "MADISON HUB",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 9,
+     "nom": "MANIFESTO",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 7,
+     "nom": "MYRTILLE DU BUST",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 1,
+     "nom": "MUSCAT DE L'ITON",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    14,
+    8,
+    11,
+    13,
+    5,
+    3,
+    10,
+    9,
+    7,
+    1
+   ],
+   "non_classes": [
+    {
+     "num": 4,
+     "nom": "MANU D'HUCHELOUP",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 6,
+     "nom": "MAC GYVER",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 12,
+     "nom": "MANDARINO FLEURY",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [
     {
      "num": 2,
@@ -1293,21 +1381,41 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/11122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-11T11:00:28Z",
+    "definitive_depuis_utc": "2026-12-11T11:00:28Z",
+    "verifiee_le_utc": "2026-12-11T11:00:28Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-11T11:00:28Z",
+    "derniere_verification_utc": "2026-12-11T11:00:28Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-11T11:00:28Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       14,
+       8,
+       11,
+       13,
+       5,
+       3,
+       10,
+       9,
+       7,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -1332,7 +1440,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
