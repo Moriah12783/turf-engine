@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "637d2af94be88531c8a27d4cfdd71dd76bf2f041",
-  "run_id": "49532399542",
+  "commit": "46a7d3d126b759674567fc4ccb4afdecb166e0c9",
+  "run_id": "49534971936",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-15",
- "genere_le_utc": "2026-12-15T11:47:48Z",
+ "genere_le_utc": "2026-12-15T12:03:59Z",
  "nb_courses": 31,
  "compte_par_statut": {
-  "EN_ATTENTE": 27,
+  "EN_ATTENTE": 26,
   "PROVISOIRE": 1,
-  "DEFINITIVE": 3,
+  "DEFINITIVE": 4,
   "ANNULEE": 0
  },
- "empreinte_sha256": "696f3f094bd028ccd665cae00691703b06a9908c0e484092e6c273ddb2b2c2fe",
+ "empreinte_sha256": "265d86b9b11e1263dc5b4680f2b1db76a059c6d4e37da2eb3add5364070f72b5",
  "courses": [
   {
    "course_id": "R1C1_15122026_PAU",
@@ -36,11 +36,11 @@
     "partants_actifs": 12
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -66,13 +66,55 @@
      "num": 9,
      "nom": "LOVELY VANA",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 4,
+     "nom": "LOCK HEART",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 11,
+     "nom": "NEZ A NEZ",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 2,
+     "nom": "EDGE OF PARADISE",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 12,
+     "nom": "NOBLESSE DE COEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 5,
+     "nom": "NUMEROBIS",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 10,
+     "nom": "CELESTE DE MAINE",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     8,
     1,
     6,
-    9
+    9,
+    4,
+    11,
+    2,
+    12,
+    5,
+    10
    ],
    "non_classes": [
     {
@@ -88,11 +130,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "8": 20.2
+    },
+    "simple_place": {
+     "8": 4.8,
+     "1": 1.7,
+     "6": 5.6
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "8-1",
+      "dividende_pour_1_eur": 18.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "8-1",
+      "dividende_pour_1_eur": 9.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "8-6",
+      "dividende_pour_1_eur": 20.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "1-6",
+      "dividende_pour_1_eur": 14.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-1",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-6",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "8-9",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-6",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-9",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-9",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "8-1-6",
+      "dividende_pour_1_eur": 173.0
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "8-1-6-9",
+      "dividende_pour_1_eur": 14.8
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -102,14 +211,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-15T11:45:24Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-15T12:00:29Z",
+    "verifiee_le_utc": "2026-12-15T12:00:29Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-15T11:45:24Z",
-    "derniere_verification_utc": "2026-12-15T11:45:24Z"
+    "derniere_modification_utc": "2026-12-15T12:00:29Z",
+    "derniere_verification_utc": "2026-12-15T12:00:29Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -123,6 +232,25 @@
        1,
        6,
        9
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-15T12:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       8,
+       1,
+       6,
+       9,
+       4,
+       11,
+       2,
+       12,
+       5,
+       10
       ]
      }
     ]
@@ -139,9 +267,9 @@
     "libelle": "PRIX CAGNOTTEAUTISME.COM (PRIX MORTIMER DE LASSENCE)",
     "discipline": "OBSTACLE_CROSS",
     "distance_m": 5600,
-    "heure_depart_utc": "2026-12-15T12:09:00Z",
+    "heure_depart_utc": "2026-12-15T12:11:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:09 GMT (13:09 Paris)",
+    "heure_depart_affichee": "12:11 GMT (13:11 Paris)",
     "partants_declares": 7,
     "partants_actifs": 7
    },
@@ -150,7 +278,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -750,7 +878,7 @@
     "verifiee_le_utc": "2026-12-15T10:30:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-15T10:30:34Z",
-    "derniere_verification_utc": "2026-12-15T11:45:24Z"
+    "derniere_verification_utc": "2026-12-15T12:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1011,7 +1139,7 @@
     "verifiee_le_utc": "2026-12-15T11:00:36Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-15T11:00:36Z",
-    "derniere_verification_utc": "2026-12-15T11:45:24Z"
+    "derniere_verification_utc": "2026-12-15T12:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1294,7 +1422,7 @@
     "verifiee_le_utc": "2026-12-15T11:30:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-15T11:30:34Z",
-    "derniere_verification_utc": "2026-12-15T11:45:24Z"
+    "derniere_verification_utc": "2026-12-15T12:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1341,15 +1469,73 @@
     "partants_actifs": 18
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 17,
+     "nom": "JEUNE ORANGE COTON",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 12,
+     "nom": "IDEAL DE NGANDA",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 10,
+     "nom": "JASMINE DE GREZ",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 15,
+     "nom": "JOSEPHA CHOUP",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 14,
+     "nom": "JULIE DU CLOS",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    17,
+    12,
+    10,
+    15,
+    14
+   ],
+   "non_classes": [
+    {
+     "num": 1,
+     "nom": "JOSS D'ATTAQUE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 6,
+     "nom": "JUSTIFY MY LOVE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 8,
+     "nom": "IDYLLE MIKA",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 18,
+     "nom": "I AM PHYT'S",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1361,21 +1547,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/15122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-15T12:00:29Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-15T12:00:29Z",
+    "derniere_verification_utc": "2026-12-15T12:00:29Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-15T12:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       17,
+       12,
+       10,
+       15,
+       14
+      ]
+     }
+    ]
    }
   },
   {
