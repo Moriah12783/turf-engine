@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "f869c70eef23cc90b538e6b384d562303da39770",
-  "run_id": "50300368157",
+  "commit": "14da7aa9af333adb0cd3f0f43233f578ce61211a",
+  "run_id": "50302894456",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-18",
- "genere_le_utc": "2026-12-18T13:05:13Z",
+ "genere_le_utc": "2026-12-18T13:18:30Z",
  "nb_courses": 31,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 21,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 9,
   "ANNULEE": 0
  },
- "empreinte_sha256": "060711497ba1d54a1bd799aa77226bc4fe35b6369a0ce7348ec1fc598b41f851",
+ "empreinte_sha256": "c4005135ad7ef62c93d2a570bb67f9530670702733ebbaefee39d1e2513c2631",
  "courses": [
   {
    "course_id": "R1C1_18122026_DEAUVILLE",
@@ -600,7 +600,7 @@
     "verifiee_le_utc": "2026-12-18T11:15:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:15:31Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -745,7 +745,7 @@
     "verifiee_le_utc": "2026-12-18T11:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:45:25Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -897,7 +897,7 @@
     "verifiee_le_utc": "2026-12-18T12:15:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T12:15:28Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -1118,7 +1118,7 @@
     "verifiee_le_utc": "2026-12-18T12:45:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T12:45:34Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 1,
@@ -1162,15 +1162,78 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 6,
+     "nom": "GRANOLA DE MARCE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 1,
+     "nom": "NOTRE DECIMA MAS",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 8,
+     "nom": "NOBLE DE CHOEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 12,
+     "nom": "PINACLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 4,
+     "nom": "LIWOOD",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    6,
+    1,
+    8,
+    12,
+    4
+   ],
+   "non_classes": [
+    {
+     "num": 2,
+     "nom": "PHEBUS DU MESNIL",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 7,
+     "nom": "NEPTUNE DU HUTREL",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 10,
+     "nom": "WILDFEUER",
+     "incident": "ARRETE"
+    },
+    {
+     "num": 11,
+     "nom": "NISSAKIA",
+     "incident": "DEROBE"
+    },
+    {
+     "num": 14,
+     "nom": "NO STRESS MACHINE",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1182,21 +1245,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-18T13:15:37Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-18T13:15:37Z",
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-18T13:15:37Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       6,
+       1,
+       8,
+       12,
+       4
+      ]
+     }
+    ]
    }
   },
   {
@@ -1530,7 +1608,7 @@
     "verifiee_le_utc": "2026-12-18T11:00:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:00:28Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -1772,7 +1850,7 @@
     "verifiee_le_utc": "2026-12-18T11:30:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:30:34Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -2078,7 +2156,7 @@
     "verifiee_le_utc": "2026-12-18T12:00:39Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T12:00:39Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -2344,7 +2422,7 @@
     "verifiee_le_utc": "2026-12-18T12:30:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T12:30:28Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 2,
@@ -2607,7 +2685,7 @@
     "verifiee_le_utc": "2026-12-18T13:00:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T13:00:31Z",
-    "derniere_verification_utc": "2026-12-18T13:00:31Z"
+    "derniere_verification_utc": "2026-12-18T13:15:37Z"
    },
    "correction": {
     "version": 1,
@@ -2647,9 +2725,9 @@
     "libelle": "PRIX DE LA NEIGE",
     "discipline": "TROT_ATTELE",
     "distance_m": 2875,
-    "heure_depart_utc": "2026-12-18T13:18:00Z",
+    "heure_depart_utc": "2026-12-18T13:19:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "13:18 GMT (14:18 Paris)",
+    "heure_depart_affichee": "13:19 GMT (14:19 Paris)",
     "partants_declares": 12,
     "partants_actifs": 12
    },
