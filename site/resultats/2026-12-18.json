@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "1aa78963586ff47be6e41d5a59f07ae56e234771",
-  "run_id": "50290765474",
+  "commit": "38ed4cf6d0ca940e9ad67d29f51524b91ed2da13",
+  "run_id": "50293158020",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-18",
- "genere_le_utc": "2026-12-18T12:04:19Z",
+ "genere_le_utc": "2026-12-18T12:18:02Z",
  "nb_courses": 31,
  "compte_par_statut": {
-  "EN_ATTENTE": 25,
+  "EN_ATTENTE": 24,
   "PROVISOIRE": 1,
-  "DEFINITIVE": 5,
+  "DEFINITIVE": 6,
   "ANNULEE": 0
  },
- "empreinte_sha256": "3da32e8622736081cdb886f1b0ccfb81e33c3bb0b799a4d41124c9a3c135ef7b",
+ "empreinte_sha256": "bda05d86f4d3571eb30d74c1072a9ffd782fb45ddc01eed75dcf409efb95033c",
  "courses": [
   {
    "course_id": "R1C1_18122026_DEAUVILLE",
@@ -600,7 +600,7 @@
     "verifiee_le_utc": "2026-12-18T11:15:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:15:31Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
     "version": 2,
@@ -745,7 +745,7 @@
     "verifiee_le_utc": "2026-12-18T11:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:45:25Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
     "version": 2,
@@ -796,11 +796,11 @@
     "partants_actifs": 7
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -826,22 +826,64 @@
      "num": 1,
      "nom": "VOL D'ARGENT",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 6,
+     "nom": "GOOD GIRL DE FAUST",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 7,
+     "nom": "QUONSTANTINE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 5,
+     "nom": "BLEKOLINA",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     4,
     2,
     3,
-    1
+    1,
+    6,
+    7,
+    5
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "4": 2.9
+    },
+    "simple_place": {
+     "4": 1.7,
+     "2": 2.6
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_ORDRE",
+      "combinaison": "4-2",
+      "dividende_pour_1_eur": 14.7
+     },
+     {
+      "type_pari": "TRIO_ORDRE",
+      "combinaison": "4-2-3",
+      "dividende_pour_1_eur": 103.1
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "4-2-3-1",
+      "dividende_pour_1_eur": 239.6
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -851,14 +893,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-18T12:00:39Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-18T12:15:28Z",
+    "verifiee_le_utc": "2026-12-18T12:15:28Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-18T12:00:39Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_modification_utc": "2026-12-18T12:15:28Z",
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -872,6 +914,22 @@
        2,
        3,
        1
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-18T12:15:28Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       2,
+       3,
+       1,
+       6,
+       7,
+       5
       ]
      }
     ]
@@ -899,7 +957,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -1323,7 +1381,7 @@
     "verifiee_le_utc": "2026-12-18T11:00:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:00:28Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
     "version": 2,
@@ -1565,7 +1623,7 @@
     "verifiee_le_utc": "2026-12-18T11:30:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T11:30:34Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
     "version": 2,
@@ -1871,7 +1929,7 @@
     "verifiee_le_utc": "2026-12-18T12:00:39Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-18T12:00:39Z",
-    "derniere_verification_utc": "2026-12-18T12:00:39Z"
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
     "version": 2,
@@ -1934,15 +1992,73 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "MARITZA D'ORION",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 15,
+     "nom": "MIDWAY DE BANVILLE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 12,
+     "nom": "MARY BEE",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 13,
+     "nom": "MILOTTE DU HOULBET",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 8,
+     "nom": "MAUVE DE FLEUR",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    15,
+    12,
+    13,
+    8
+   ],
+   "non_classes": [
+    {
+     "num": 2,
+     "nom": "MUSICA D'OURVILLE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 4,
+     "nom": "MELODY MADJI",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 5,
+     "nom": "MASCOTTE DU PERCHE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 9,
+     "nom": "MANHATTAN JENILOU",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1954,21 +2070,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/18122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-18T12:15:28Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-18T12:15:28Z",
+    "derniere_verification_utc": "2026-12-18T12:15:28Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-18T12:15:28Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       15,
+       12,
+       13,
+       8
+      ]
+     }
+    ]
    }
   },
   {
