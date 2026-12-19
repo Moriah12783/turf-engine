@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "1b5729f927cc57118a917ed43c9176a6ff4a93ab",
-  "run_id": "50483319996",
+  "commit": "99f5ace1ada874b99cc4ff5796e106544153cbe3",
+  "run_id": "50484662723",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-19",
- "genere_le_utc": "2026-12-19T11:50:12Z",
+ "genere_le_utc": "2026-12-19T12:03:41Z",
  "nb_courses": 41,
  "compte_par_statut": {
-  "EN_ATTENTE": 34,
+  "EN_ATTENTE": 33,
   "PROVISOIRE": 1,
-  "DEFINITIVE": 6,
+  "DEFINITIVE": 7,
   "ANNULEE": 0
  },
- "empreinte_sha256": "78d7dcc9aa47997d518e899ea46ba24cd09f32112609c7975fc8245075e28095",
+ "empreinte_sha256": "4a9cddf1f8069f6da5dfad5d02aed1665aaade5f5ec854bc068e5f202f6f7911",
  "courses": [
   {
    "course_id": "R1C1_19122026_VINCENNES",
@@ -675,7 +675,7 @@
     "verifiee_le_utc": "2026-12-19T10:00:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T10:00:32Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -884,7 +884,7 @@
     "verifiee_le_utc": "2026-12-19T10:30:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T10:30:28Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -1098,7 +1098,7 @@
     "verifiee_le_utc": "2026-12-19T11:00:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T11:00:32Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -1386,7 +1386,7 @@
     "verifiee_le_utc": "2026-12-19T11:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T11:30:26Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -1432,14 +1432,51 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 7,
+     "nom": "JOJOBA DE QUERAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 15,
+     "nom": "HELIOS SI",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 11,
+     "nom": "KHAL'S FELLA",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 2,
+     "nom": "KISS ME HONEY",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 10,
+     "nom": "KELLE BEAUTE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    7,
+    15,
+    11,
+    2,
+    10
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -1452,21 +1489,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/19122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-19T12:00:39Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-19T12:00:39Z",
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-19T12:00:39Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       7,
+       15,
+       11,
+       2,
+       10
+      ]
+     }
+    ]
    }
   },
   {
@@ -1778,7 +1830,7 @@
     "verifiee_le_utc": "2026-12-19T10:45:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T10:45:29Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -1950,7 +2002,7 @@
     "verifiee_le_utc": "2026-12-19T11:15:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-19T11:15:31Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
     "version": 1,
@@ -1994,11 +2046,11 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -2024,13 +2076,27 @@
      "num": 6,
      "nom": "NUANCE D'AINAY",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 4,
+     "nom": "NUPSSA DE MEE",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "NANA DES BRIERES",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     2,
     7,
     3,
-    6
+    6,
+    4,
+    8
    ],
    "non_classes": [
     {
@@ -2051,11 +2117,48 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "2": 8.3
+    },
+    "simple_place": {
+     "2": 2.4,
+     "7": 2.2,
+     "3": 2.8
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "2-7",
+      "dividende_pour_1_eur": 19.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-7",
+      "dividende_pour_1_eur": 6.0
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-3",
+      "dividende_pour_1_eur": 7.1
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-3",
+      "dividende_pour_1_eur": 7.4
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "2-7-3",
+      "dividende_pour_1_eur": 48.7
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "2-7-3-6",
+      "dividende_pour_1_eur": 1617.0
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -2065,14 +2168,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-19T11:45:28Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-19T12:00:39Z",
+    "verifiee_le_utc": "2026-12-19T12:00:39Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-19T11:45:28Z",
-    "derniere_verification_utc": "2026-12-19T11:45:28Z"
+    "derniere_modification_utc": "2026-12-19T12:00:39Z",
+    "derniere_verification_utc": "2026-12-19T12:00:39Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -2086,6 +2189,21 @@
        7,
        3,
        6
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-19T12:00:39Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       2,
+       7,
+       3,
+       6,
+       4,
+       8
       ]
      }
     ]
@@ -2102,9 +2220,9 @@
     "libelle": "PRIX DU PAU HUNT RACES",
     "discipline": "OBSTACLE_CROSS",
     "distance_m": 4100,
-    "heure_depart_utc": "2026-12-19T12:03:00Z",
+    "heure_depart_utc": "2026-12-19T12:09:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:03 GMT (13:03 Paris)",
+    "heure_depart_affichee": "12:09 GMT (13:09 Paris)",
     "partants_declares": 10,
     "partants_actifs": 10
    },
@@ -2113,7 +2231,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "JOKEYS_MONTENT_A_CHEVAL"
    },
    "classement": [],
    "arrivee": [],
