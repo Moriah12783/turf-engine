@@ -12582,8 +12582,8 @@
       "priced_ratio": 1.0,
       "edition_provisoire": false,
       "provisoire_reason": null,
-      "publishable": true,
-      "publication_reason": "OK",
+      "publishable": false,
+      "publication_reason": "RACE_STARTED",
       "display_horizon": "T15",
       "editions_moteur": {
         "T_MATIN": {
@@ -12647,9 +12647,9 @@
       "autostart": false,
       "scheduled_start_time": "18:02 GMT (19:02 Paris)",
       "is_finished": false,
-      "status": "PROGRAMMÉE",
+      "status": "PARTIE",
       "is_cancelled": false,
-      "is_started": false,
+      "is_started": true,
       "start_time_utc": "2026-12-20T18:02:00Z",
       "contract_recorded": true,
       "confidence_stars": 3,
@@ -12804,7 +12804,7 @@
       "couv_moteur_count": 0,
       "couv_marche": "0/5",
       "couv_marche_count": 0,
-      "couverture_label": "Course à venir",
+      "couverture_label": "Course partie",
       "decision": "Bases: 5 - 2",
       "decision_badge": "badge-base",
       "runners": [
@@ -12962,7 +12962,7 @@
       "provisoire_reason": null,
       "publishable": true,
       "publication_reason": "OK",
-      "display_horizon": "T90",
+      "display_horizon": "T30",
       "editions_moteur": {
         "T_MATIN": {
           "sel": "1-2-8-4-6-7-3-5",
@@ -12975,6 +12975,13 @@
           "sel": "2-1-3-6-7-4-8-5",
           "nominal": false,
           "lock": "17:00",
+          "priced_ratio": 1.0,
+          "odds_real": true
+        },
+        "T30": {
+          "sel": "2-3-1-4-7-6-8-5",
+          "nominal": false,
+          "lock": "18:00",
           "priced_ratio": 1.0,
           "odds_real": true
         }
@@ -12993,6 +13000,13 @@
           "lock": "17:00",
           "priced_ratio": 1.0,
           "odds_real": true
+        },
+        "T30": {
+          "sel": "2-1-3-4-6-7-8-5",
+          "nominal": false,
+          "lock": "18:00",
+          "priced_ratio": 1.0,
+          "odds_real": true
         }
       },
       "date": "2026-12-20",
@@ -13009,25 +13023,25 @@
       "is_started": false,
       "start_time_utc": "2026-12-20T18:34:00Z",
       "contract_recorded": true,
-      "confidence_stars": 3,
-      "confidence_label": "⭐⭐⭐ (Course Ouverte - Équilibre Favoris / Outsiders)",
+      "confidence_stars": 4,
+      "confidence_label": "⭐⭐⭐⭐ (Course Favorable - Bon niveau de confiance)",
       "is_no_bet": false,
       "is_master": false,
       "np_nums": [],
-      "sel_moteur": "2-1-3-6-7-4-8-5",
+      "sel_moteur": "2-3-1-4-7-6-8-5",
       "sel_moteur_list": [
         2,
-        1,
         3,
-        6,
-        7,
+        1,
         4,
+        7,
+        6,
         8,
         5
       ],
       "bases": [
         2,
-        1
+        3
       ],
       "outsider_num": 5,
       "regrets": [],
@@ -13040,11 +13054,11 @@
             "libelle": "Couplé Placé (ou 2sur4)",
             "chevaux": [
               2,
-              1
+              3
             ],
             "bases": [
               2,
-              1
+              3
             ],
             "associes": [],
             "combinaisons": 1,
@@ -13052,19 +13066,19 @@
             "cout_total_eur": 2.0,
             "eligible": true,
             "motif_ineligibilite": null,
-            "texte": "2 - 1"
+            "texte": "2 - 3"
           },
           {
             "produit": "TRIO",
             "libelle": "Trio (Couplé Gagnant)",
             "chevaux": [
               2,
-              1,
+              3,
               5
             ],
             "bases": [
               2,
-              1
+              3
             ],
             "associes": [
               5
@@ -13074,81 +13088,81 @@
             "cout_total_eur": 2.0,
             "eligible": true,
             "motif_ineligibilite": null,
-            "texte": "2 - 1 - 5"
+            "texte": "2 - 3 - 5"
           },
           {
             "produit": "QUINTE_PLUS",
             "libelle": "Quinté+ champ réduit",
             "chevaux": [
               2,
-              1,
               3,
-              6,
+              1,
+              4,
               7,
-              4
+              6
             ],
             "bases": [
               2,
-              1
+              3
             ],
             "associes": [
-              3,
-              6,
+              1,
+              4,
               7,
-              4
+              6
             ],
             "combinaisons": 4,
             "mise_unitaire_eur": 2.0,
             "cout_total_eur": null,
             "eligible": false,
             "motif_ineligibilite": "PARI_NON_OUVERT",
-            "texte": "2 - 1 - X - X - X / 3, 6, 7, 4"
+            "texte": "2 - 3 - X - X - X / 1, 4, 7, 6"
           }
         ],
         "ticket_securite": {
           "pari": "Couplé Placé (ou 2sur4)",
           "chevaux": [
             2,
-            1
+            3
           ],
-          "formule": "2 - 1",
+          "formule": "2 - 3",
           "mise_base_eur": 2.0
         },
         "ticket_trio": {
           "pari": "Trio (Couplé Gagnant)",
           "chevaux": [
             2,
-            1,
+            3,
             5
           ],
-          "formule": "2 - 1 - 5",
+          "formule": "2 - 3 - 5",
           "mise_base_eur": 2.0
         },
         "quinte_champ_reduit": {
           "pari": "Quinté+ champ réduit",
           "bases_fixes": [
             2,
-            1
+            3
           ],
           "associes": [
-            3,
-            6,
+            1,
+            4,
             7,
-            4
+            6
           ],
-          "formule": "2 - 1 - X - X - X / 3, 6, 7, 4",
+          "formule": "2 - 3 - X - X - X / 1, 4, 7, 6",
           "combinaisons": 4,
           "budget_conseille_eur": null
         }
       },
-      "sel_marche": "2-1-6-3-7-4-8-5",
+      "sel_marche": "2-1-3-4-6-7-8-5",
       "sel_marche_list": [
         2,
         1,
-        6,
         3,
-        7,
         4,
+        6,
+        7,
         8,
         5
       ],
@@ -13162,7 +13176,7 @@
       "couv_marche": "0/5",
       "couv_marche_count": 0,
       "couverture_label": "Course à venir",
-      "decision": "Bases: 2 - 1",
+      "decision": "Bases: 2 - 3",
       "decision_badge": "badge-base",
       "runners": [
         {
@@ -13173,13 +13187,31 @@
           "draw": 3,
           "music": "6p1p1p",
           "morning_odds": 2.1,
-          "live_odds": 2.5,
+          "live_odds": 2.7,
           "o_t90": 3.4,
-          "o_t30": null,
+          "o_t30": 2.7,
           "o_t15": null,
-          "prob_pct": 24.3,
-          "value_index": 0.83,
-          "smart_signal": "FORTE_HAUSSE_DELAISSE",
+          "prob_pct": 30.3,
+          "value_index": 0.82,
+          "smart_signal": "LEGERE_HAUSSE",
+          "is_np": false,
+          "odds_real": true
+        },
+        {
+          "num": 3,
+          "name": "SENORITO",
+          "driver": "T.TRULLIER",
+          "shoeing": "FERRE",
+          "draw": 6,
+          "music": "1p1p8p1p9p4p0p5p6p",
+          "morning_odds": 36.0,
+          "live_odds": 5.4,
+          "o_t90": 7.2,
+          "o_t30": 5.4,
+          "o_t15": null,
+          "prob_pct": 17.7,
+          "value_index": 0.95,
+          "smart_signal": "FORTE_BAISSE_INSIDER",
           "is_np": false,
           "odds_real": true
         },
@@ -13193,29 +13225,29 @@
           "morning_odds": 1.1,
           "live_odds": 4.7,
           "o_t90": 5.1,
-          "o_t30": null,
+          "o_t30": 4.7,
           "o_t15": null,
-          "prob_pct": 15.9,
-          "value_index": 0.81,
+          "prob_pct": 17.0,
+          "value_index": 0.8,
           "smart_signal": "FORTE_HAUSSE_DELAISSE",
           "is_np": false,
           "odds_real": true
         },
         {
-          "num": 3,
-          "name": "SENORITO",
-          "driver": "T.TRULLIER",
+          "num": 4,
+          "name": "GO LOVE",
+          "driver": "M.GRANDIN",
           "shoeing": "FERRE",
-          "draw": 6,
-          "music": "1p1p8p1p9p4p0p5p6p",
-          "morning_odds": 36.0,
-          "live_odds": 5.5,
-          "o_t90": 7.2,
-          "o_t30": null,
+          "draw": 5,
+          "music": "1p5p6p7p0p1p3p6p2p1p",
+          "morning_odds": 4.5,
+          "live_odds": 10.0,
+          "o_t90": 9.4,
+          "o_t30": 10.0,
           "o_t15": null,
-          "prob_pct": 14.2,
-          "value_index": 1.02,
-          "smart_signal": "FORTE_BAISSE_INSIDER",
+          "prob_pct": 8.3,
+          "value_index": 0.84,
+          "smart_signal": "FORTE_HAUSSE_DELAISSE",
           "is_np": false,
           "odds_real": true
         },
@@ -13229,11 +13261,11 @@
           "morning_odds": 4.5,
           "live_odds": 11.0,
           "o_t90": 6.9,
-          "o_t30": null,
+          "o_t30": 11.0,
           "o_t15": null,
-          "prob_pct": 11.7,
+          "prob_pct": 7.4,
           "value_index": 0.81,
-          "smart_signal": "LEGERE_HAUSSE",
+          "smart_signal": "FORTE_HAUSSE_DELAISSE",
           "is_np": false,
           "odds_real": true
         },
@@ -13247,28 +13279,10 @@
           "morning_odds": 1.4,
           "live_odds": 11.0,
           "o_t90": 8.4,
-          "o_t30": null,
+          "o_t30": 11.0,
           "o_t15": null,
-          "prob_pct": 9.7,
-          "value_index": 0.81,
-          "smart_signal": "FORTE_HAUSSE_DELAISSE",
-          "is_np": false,
-          "odds_real": true
-        },
-        {
-          "num": 4,
-          "name": "GO LOVE",
-          "driver": "M.GRANDIN",
-          "shoeing": "FERRE",
-          "draw": 5,
-          "music": "1p5p6p7p0p1p3p6p2p1p",
-          "morning_odds": 4.5,
-          "live_odds": 13.0,
-          "o_t90": 9.4,
-          "o_t30": null,
-          "o_t15": null,
-          "prob_pct": 8.9,
-          "value_index": 0.84,
+          "prob_pct": 7.4,
+          "value_index": 0.82,
           "smart_signal": "FORTE_HAUSSE_DELAISSE",
           "is_np": false,
           "odds_real": true
@@ -13283,11 +13297,11 @@
           "morning_odds": 10.0,
           "live_odds": 13.0,
           "o_t90": 10.0,
-          "o_t30": null,
+          "o_t30": 13.0,
           "o_t15": null,
-          "prob_pct": 8.4,
+          "prob_pct": 6.5,
           "value_index": 0.84,
-          "smart_signal": "STABLE",
+          "smart_signal": "LEGERE_HAUSSE",
           "is_np": false,
           "odds_real": true
         },
@@ -13299,13 +13313,13 @@
           "draw": 8,
           "music": "0p1p6p7p0p2p0p2p4p0p",
           "morning_odds": 19.0,
-          "live_odds": 18.0,
+          "live_odds": 16.0,
           "o_t90": 13.0,
-          "o_t30": null,
+          "o_t30": 16.0,
           "o_t15": null,
-          "prob_pct": 6.9,
-          "value_index": 0.89,
-          "smart_signal": "FORTE_BAISSE_INSIDER",
+          "prob_pct": 5.3,
+          "value_index": 0.85,
+          "smart_signal": "STABLE",
           "is_np": false,
           "odds_real": true
         }
@@ -13523,7 +13537,7 @@
           "draw": 4,
           "music": "4p4p4p3p",
           "morning_odds": 1.7,
-          "live_odds": 1.8,
+          "live_odds": 1.9,
           "o_t90": 2.0,
           "o_t30": null,
           "o_t15": null,
@@ -13541,7 +13555,7 @@
           "draw": 1,
           "music": "2p7p3p5p8p",
           "morning_odds": 18.0,
-          "live_odds": 7.2,
+          "live_odds": 7.1,
           "o_t90": 6.6,
           "o_t30": null,
           "o_t15": null,
@@ -13559,7 +13573,7 @@
           "draw": 5,
           "music": "1p4p4p",
           "morning_odds": 1.7,
-          "live_odds": 7.9,
+          "live_odds": 7.2,
           "o_t90": 7.3,
           "o_t30": null,
           "o_t15": null,
@@ -13577,7 +13591,7 @@
           "draw": 7,
           "music": "4p1p0p3p",
           "morning_odds": 3.8,
-          "live_odds": 10.0,
+          "live_odds": 11.0,
           "o_t90": 10.0,
           "o_t30": null,
           "o_t15": null,
@@ -13595,7 +13609,7 @@
           "draw": 6,
           "music": "3p6p6p",
           "morning_odds": 7.3,
-          "live_odds": 11.0,
+          "live_odds": 12.0,
           "o_t90": 10.0,
           "o_t30": null,
           "o_t15": null,
@@ -13613,7 +13627,7 @@
           "draw": 8,
           "music": "5p5p3p",
           "morning_odds": 9.7,
-          "live_odds": 11.0,
+          "live_odds": 12.0,
           "o_t90": 11.0,
           "o_t30": null,
           "o_t15": null,
@@ -13649,7 +13663,7 @@
           "draw": 2,
           "music": "6p5p0p",
           "morning_odds": 3.6,
-          "live_odds": 30.0,
+          "live_odds": 17.0,
           "o_t90": 30.0,
           "o_t30": null,
           "o_t15": null,
