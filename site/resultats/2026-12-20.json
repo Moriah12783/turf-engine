@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "9865d6a962b74f96c4ecc9d1fb3f0da47dc79602",
-  "run_id": "50625317170",
+  "commit": "97c104998e874c7ac20cdeed15b148a8c872ca7e",
+  "run_id": "50626861294",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-20",
- "genere_le_utc": "2026-12-20T12:35:20Z",
+ "genere_le_utc": "2026-12-20T12:48:45Z",
  "nb_courses": 25,
  "compte_par_statut": {
   "EN_ATTENTE": 20,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 4,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 5,
   "ANNULEE": 0
  },
- "empreinte_sha256": "ab1d37b470a29be6cc3c814daecb856dd12ea3b415a18fe96ee96bf9e77a882e",
+ "empreinte_sha256": "f82b21db1f11d1917dcc9c58a111b8b2b4fbbcc3b92c0518d19b7f9ab88698f9",
  "courses": [
   {
    "course_id": "R1C1_20122026_VINCENNES",
@@ -36,11 +36,11 @@
     "partants_actifs": 12
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -66,22 +66,145 @@
      "num": 5,
      "nom": "OLGAYA",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 12,
+     "nom": "OLDHAM",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "OASIS DU CHOQUEL",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 10,
+     "nom": "OLYMPIC JOY",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 9,
+     "nom": "OBJECTION AR",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 4,
+     "nom": "ON THE BEACH",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 1,
+     "nom": "OLIVIA DE MER",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 2,
+     "nom": "OLYMPE DE BELINE",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 3,
+     "nom": "OLA VALLIERE",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     11,
     7,
     6,
-    5
+    5,
+    12,
+    8,
+    10,
+    9,
+    4,
+    1,
+    2,
+    3
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "11": 4.8
+    },
+    "simple_place": {
+     "11": 2.4,
+     "7": 4.0,
+     "6": 4.5
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "11-7",
+      "dividende_pour_1_eur": 36.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "11-7",
+      "dividende_pour_1_eur": 11.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "11-6",
+      "dividende_pour_1_eur": 9.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-6",
+      "dividende_pour_1_eur": 17.8
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-7",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-6",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-5",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-6",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-5",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "6-5",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "11-7-6",
+      "dividende_pour_1_eur": 143.6
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "11-7-6-5",
+      "dividende_pour_1_eur": 5.8
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -91,14 +214,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-20T12:30:32Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-20T12:45:44Z",
+    "verifiee_le_utc": "2026-12-20T12:45:44Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-20T12:30:32Z",
-    "derniere_verification_utc": "2026-12-20T12:30:32Z"
+    "derniere_modification_utc": "2026-12-20T12:45:44Z",
+    "derniere_verification_utc": "2026-12-20T12:45:44Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -112,6 +235,27 @@
        7,
        6,
        5
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-20T12:45:44Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       11,
+       7,
+       6,
+       5,
+       12,
+       8,
+       10,
+       9,
+       4,
+       1,
+       2,
+       3
       ]
      }
     ]
@@ -790,7 +934,7 @@
     "verifiee_le_utc": "2026-12-20T10:45:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-20T10:45:28Z",
-    "derniere_verification_utc": "2026-12-20T12:30:32Z"
+    "derniere_verification_utc": "2026-12-20T12:45:44Z"
    },
    "correction": {
     "version": 1,
@@ -1034,7 +1178,7 @@
     "verifiee_le_utc": "2026-12-20T11:15:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-20T11:15:27Z",
-    "derniere_verification_utc": "2026-12-20T12:30:32Z"
+    "derniere_verification_utc": "2026-12-20T12:45:44Z"
    },
    "correction": {
     "version": 1,
@@ -1270,7 +1414,7 @@
     "verifiee_le_utc": "2026-12-20T11:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-20T11:45:26Z",
-    "derniere_verification_utc": "2026-12-20T12:30:32Z"
+    "derniere_verification_utc": "2026-12-20T12:45:44Z"
    },
    "correction": {
     "version": 1,
@@ -1528,7 +1672,7 @@
     "verifiee_le_utc": "2026-12-20T12:30:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-20T12:30:32Z",
-    "derniere_verification_utc": "2026-12-20T12:30:32Z"
+    "derniere_verification_utc": "2026-12-20T12:45:44Z"
    },
    "correction": {
     "version": 2,
@@ -1593,7 +1737,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
