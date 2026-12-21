@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "66f23a225a777b73c1eb22902429132d34383f97",
-  "run_id": "50814204118",
+  "commit": "da554c443bf405cc1de5313278ece4657f4ba8a8",
+  "run_id": "50816890195",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-21",
- "genere_le_utc": "2026-12-21T13:49:40Z",
+ "genere_le_utc": "2026-12-21T14:03:50Z",
  "nb_courses": 25,
  "compte_par_statut": {
   "EN_ATTENTE": 18,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 6,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 7,
   "ANNULEE": 0
  },
- "empreinte_sha256": "18605bf072240557dcf2875305e44b2608a28a1e3bd745d90a86df88ce014467",
+ "empreinte_sha256": "7167d600ff15b26d3f4d7dfedbe3aaa690f6d18b70863e6d483dad22ff7cef01",
  "courses": [
   {
    "course_id": "R1C1_21122026_DEAUVILLE",
@@ -286,7 +286,7 @@
     "verifiee_le_utc": "2026-12-21T13:15:33Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T13:15:33Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 2,
@@ -350,11 +350,11 @@
     "partants_actifs": 14
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -386,6 +386,60 @@
      "num": 7,
      "nom": "MORNING FIVE",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 10,
+     "nom": "ISTOUTIE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 14,
+     "nom": "TUNDRA",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 5,
+     "nom": "MIA FAST",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 12,
+     "nom": "ECLAIR DE VATI",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 9,
+     "nom": "DREAM IN NORMANDY",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 6,
+     "nom": "SAINT PHONIE",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 13,
+     "nom": "JOHNNY JANE",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 3,
+     "nom": "JOHNNY DRIVE",
+     "dead_heat": false
+    },
+    {
+     "rang": 14,
+     "num": 8,
+     "nom": "SIXTINE BAAL",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -393,33 +447,109 @@
     11,
     2,
     4,
-    7
+    7,
+    10,
+    14,
+    5,
+    12,
+    9,
+    6,
+    13,
+    3,
+    8
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "1": 2.8
+    },
+    "simple_place": {
+     "1": 1.5,
+     "11": 1.6,
+     "2": 4.0
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "1-11",
+      "dividende_pour_1_eur": 5.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "1-11",
+      "dividende_pour_1_eur": 2.9
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "1-2",
+      "dividende_pour_1_eur": 7.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "11-2",
+      "dividende_pour_1_eur": 8.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-11",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-2",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-4",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-2",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-4",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-4",
+      "dividende_pour_1_eur": 2.2
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "1-11-2",
+      "dividende_pour_1_eur": 34.7
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "1-11-2-4",
+      "dividende_pour_1_eur": 2.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": "PMU_PARTICIPANTS",
+    "canal": "PMU_PROGRAMME",
     "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/21122026"
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-21T13:45:29Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-21T14:00:50Z",
+    "verifiee_le_utc": "2026-12-21T14:00:50Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-21T13:45:29Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_modification_utc": "2026-12-21T14:00:50Z",
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -434,6 +564,29 @@
        2,
        4,
        7
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-21T14:00:50Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       1,
+       11,
+       2,
+       4,
+       7,
+       10,
+       14,
+       5,
+       12,
+       9,
+       6,
+       13,
+       3,
+       8
       ]
      }
     ]
@@ -450,9 +603,9 @@
     "libelle": "PRIX DE LA MAISON DU POT DE CUIVRE",
     "discipline": "PLAT",
     "distance_m": 2500,
-    "heure_depart_utc": "2026-12-21T14:05:00Z",
+    "heure_depart_utc": "2026-12-21T14:13:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "14:05 GMT (15:05 Paris)",
+    "heure_depart_affichee": "14:13 GMT (15:13 Paris)",
     "partants_declares": 14,
     "partants_actifs": 14
    },
@@ -461,7 +614,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -1039,7 +1192,7 @@
     "verifiee_le_utc": "2026-12-21T11:15:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T11:15:27Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 2,
@@ -1272,7 +1425,7 @@
     "verifiee_le_utc": "2026-12-21T11:45:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T11:45:28Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 1,
@@ -1509,7 +1662,7 @@
     "verifiee_le_utc": "2026-12-21T12:15:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T12:15:30Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 1,
@@ -1734,7 +1887,7 @@
     "verifiee_le_utc": "2026-12-21T12:45:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T12:45:28Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 1,
@@ -2019,7 +2172,7 @@
     "verifiee_le_utc": "2026-12-21T13:45:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-21T13:45:29Z",
-    "derniere_verification_utc": "2026-12-21T13:45:29Z"
+    "derniere_verification_utc": "2026-12-21T14:00:50Z"
    },
    "correction": {
     "version": 1,
@@ -2069,7 +2222,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
