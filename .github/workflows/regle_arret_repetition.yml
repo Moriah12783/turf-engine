@@ -1,0 +1,90 @@
+name: Répétition du lecteur de la règle d'arrêt (compteur seul)
+
+# NE PAS FUSIONNER. Répétition proposée par le dev NVE le 22/12/2026 : le
+# lecteur gelé (docs/REGLE_ARRET.md) tourne en mode compteur sur une COPIE en
+# lecture seule de la base, pour savoir avant la lecture unique du 30/12 si le
+# témoin NVE est lisible sur les données réelles. Avant le 30/12, le lecteur
+# ne rend que des comptes, sans aucun gain : c'est la règle gelée.
+#
+# Garde-fous :
+#   - refus à partir du 28/12/2026 (UTC) : une relance tardive ne peut pas
+#     devenir une lecture ;
+#   - empreintes du lecteur et de ses modules vérifiées, comme le 30/12 ;
+#   - la sortie est contrôlée AVANT d'être affichée : une seule ligne
+#     REGLE_ARRET_COMPTEUR, aux seuls champs de comptes ; sinon rien n'est
+#     affiché et le job échoue ;
+#   - aucune écriture : ni sur R2, ni dans le dépôt.
+# Il tourne depuis la PR, sans fusion : rien n'entre sur main pendant la
+# fenêtre de production.
+
+on:
+  pull_request:
+    paths:
+      - ".github/workflows/regle_arret_repetition.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: regle-arret-repetition
+  cancel-in-progress: false
+
+jobs:
+  repetition:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUNBUFFERED: "1"
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      R2_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+      R2_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+      R2_BUCKET: ${{ secrets.R2_BUCKET }}
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Date guard (never a reading)
+        run: |
+          set -euo pipefail
+          aujourdhui=$(date -u +%F)
+          if [[ ! "$aujourdhui" < "2026-12-28" ]]; then
+            echo "REPETITION_REFUSEE : plus de répétition à partir du 2026-12-28 (aujourd'hui $aujourdhui UTC)"; exit 1
+          fi
+
+      - name: Check frozen fingerprints
+        run: |
+          sha256sum -c - <<'SUMS'
+          a2bacbea6bca7d96caec129493651d65a81d4868f3c0b544689826f4d0c5623d  turf_lab/regle_arret.py
+          5c3b379b903378ac471c5e66562a51eeac23697d64b8ac94fe9f49dfee58fa61  turf_lab/ombre_lecture.py
+          79fee2b28ba07e1577a705086ae3866b3158cee0bf5813b3ad06dc74785fb5b7  turf_lab/ombre.py
+          4f3d5c4471dca1a15119bd15e65479d8cacb64b9eda272206d59c5edeaeb9a80  turf_lab/r2_store.py
+          SUMS
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -q --retries 10 --timeout 60 "numpy>=1.26,<3" "boto3>=1.36,<2"
+
+      - name: Fetch a read-only copy of the bench (never pushed)
+        run: python -m turf_lab.r2_store fetch --db copie_banc.db
+
+      - name: Frozen reader, counter only (output checked before it is shown)
+        run: |
+          set -euo pipefail
+          python -m turf_lab.regle_arret --banc copie_banc.db > sortie.txt 2> erreurs.txt || { echo "REPETITION_ECHEC : le lecteur a échoué ($(wc -l < erreurs.txt) lignes d'erreur, non affichées)"; exit 1; }
+          python - <<'PY'
+          import json, sys
+          CHAMPS = {"fenetre", "lecture_le", "cle", "temoin", "jours_avec_edition", "editions_eligibles",
+                    "editions_en_repli", "editions_recette_a_lisibles", "exclusions", "prochaine_lecture"}
+          lignes = open("sortie.txt", encoding="utf-8").read().splitlines()
+          tag = "REGLE_ARRET_COMPTEUR "
+          if len(lignes) != 1 or not lignes[0].startswith(tag):
+              sys.exit("REPETITION_REFUSEE : sortie inattendue, non affichée")
+          d = json.loads(lignes[0][len(tag):])
+          if set(d) != CHAMPS or not all(isinstance(n, int) for n in d["exclusions"].values()):
+              sys.exit("REPETITION_REFUSEE : champs inattendus, sortie non affichée")
+          print(lignes[0])
+          PY
