@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "1d98d1dd475e967f6936170bf84a6259dbb7060a",
-  "run_id": "51037461413",
+  "commit": "6f1a4162ae8a8cf25e1ef296f11ee9ea22e722c0",
+  "run_id": "51040343807",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-22",
- "genere_le_utc": "2026-12-22T10:48:07Z",
+ "genere_le_utc": "2026-12-22T11:05:21Z",
  "nb_courses": 24,
  "compte_par_statut": {
-  "EN_ATTENTE": 24,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 23,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 0,
   "ANNULEE": 0
  },
- "empreinte_sha256": "f545ad31646fb03273742e7bc62df3a7c18d913c5be7cc76b10df3e06068090f",
+ "empreinte_sha256": "3e63d81a9aabe0a47686835084e0d6653f4a1d938f40a82432c4c4e684ad3737",
  "courses": [
   {
    "course_id": "R1C1_22122026_VINCENNES",
@@ -481,14 +481,44 @@
     "partants_actifs": 7
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 1,
+     "nom": "AL RIFFAA",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 4,
+     "nom": "MINEDOR DE BOZOULS",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 5,
+     "nom": "CHAKIFA",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 2,
+     "nom": "ZAKYNA AL ZARAYAN",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    1,
+    4,
+    5,
+    2
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -501,21 +531,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/22122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-22T11:00:35Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-22T11:00:35Z",
+    "derniere_verification_utc": "2026-12-22T11:00:35Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-22T11:00:35Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       1,
+       4,
+       5,
+       2
+      ]
+     }
+    ]
    }
   },
   {
