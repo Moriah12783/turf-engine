@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "d2819a263cef4da3dd8b7d30b27b4e5186282bb7",
-  "run_id": "51046212816",
+  "commit": "3664b7c48b05d4d5e764d488b3f52f2d772fc898",
+  "run_id": "51049086104",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-22",
- "genere_le_utc": "2026-12-22T11:34:26Z",
+ "genere_le_utc": "2026-12-22T11:48:09Z",
  "nb_courses": 24,
  "compte_par_statut": {
   "EN_ATTENTE": 22,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 1,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 2,
   "ANNULEE": 0
  },
- "empreinte_sha256": "8480ec6fbcce20859d68284485d03b3303330cc7a57f4e2329351182647c9bad",
+ "empreinte_sha256": "c8d7aac99beb9b5c23d1754e0ae7af2fbfd91669132b4cf06ef0315994123aa8",
  "courses": [
   {
    "course_id": "R1C1_22122026_VINCENNES",
@@ -582,7 +582,7 @@
     "verifiee_le_utc": "2026-12-22T11:15:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-22T11:15:34Z",
-    "derniere_verification_utc": "2026-12-22T11:30:32Z"
+    "derniere_verification_utc": "2026-12-22T11:45:30Z"
    },
    "correction": {
     "version": 2,
@@ -638,11 +638,11 @@
     "partants_actifs": 8
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -668,22 +668,87 @@
      "num": 2,
      "nom": "LE MATELOT",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 5,
+     "nom": "PADUA",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "LADY ILZE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 1,
+     "nom": "EMPEL",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 7,
+     "nom": "KHOZAN",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     4,
     6,
     3,
-    2
+    2,
+    5,
+    8,
+    1,
+    7
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "4": 2.5
+    },
+    "simple_place": {
+     "4": 1.2,
+     "6": 1.7,
+     "3": 1.2
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "4-6",
+      "dividende_pour_1_eur": 7.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-6",
+      "dividende_pour_1_eur": 2.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-3",
+      "dividende_pour_1_eur": 1.9
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-3",
+      "dividende_pour_1_eur": 3.3
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "4-6-3",
+      "dividende_pour_1_eur": 11.1
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "4-6-3-2",
+      "dividende_pour_1_eur": 53.4
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -693,14 +758,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-22T11:30:32Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-22T11:45:30Z",
+    "verifiee_le_utc": "2026-12-22T11:45:30Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-22T11:30:32Z",
-    "derniere_verification_utc": "2026-12-22T11:30:32Z"
+    "derniere_modification_utc": "2026-12-22T11:45:30Z",
+    "derniere_verification_utc": "2026-12-22T11:45:30Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -714,6 +779,23 @@
        6,
        3,
        2
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-22T11:45:30Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       6,
+       3,
+       2,
+       5,
+       8,
+       1,
+       7
       ]
      }
     ]
@@ -741,7 +823,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
