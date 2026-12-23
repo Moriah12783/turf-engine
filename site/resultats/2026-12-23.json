@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "217a3cd7747d18b9d84f073ed279bbeb2cb1c032",
-  "run_id": "51332577575",
+  "commit": "476b388713d9d37908bfb02436ce436d79950036",
+  "run_id": "51335460699",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-23",
- "genere_le_utc": "2026-12-23T12:33:05Z",
+ "genere_le_utc": "2026-12-23T12:49:19Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 21,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "ac0763878fc4557106ac5b8dbb45c4ab48ee9859b704883c906b9f1e28eeae2b",
+ "empreinte_sha256": "df75c9dc9b8042a46dce77f60e2433a9cfa94f438a2f6fb174829dd271a0233c",
  "courses": [
   {
    "course_id": "R1C1_23122026_DEAUVILLE",
@@ -29,9 +29,9 @@
     "libelle": "PRIX DE LA SUISSE NORMANDE",
     "discipline": "PLAT",
     "distance_m": 1300,
-    "heure_depart_utc": "2026-12-23T12:55:00Z",
+    "heure_depart_utc": "2026-12-23T12:57:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:55 GMT (13:55 Paris)",
+    "heure_depart_affichee": "12:57 GMT (13:57 Paris)",
     "partants_declares": 16,
     "partants_actifs": 15
    },
@@ -750,7 +750,7 @@
     "verifiee_le_utc": "2026-12-23T11:15:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-23T11:15:28Z",
-    "derniere_verification_utc": "2026-12-23T12:30:30Z"
+    "derniere_verification_utc": "2026-12-23T12:45:34Z"
    },
    "correction": {
     "version": 2,
@@ -941,7 +941,7 @@
     "verifiee_le_utc": "2026-12-23T11:45:44Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-23T11:45:44Z",
-    "derniere_verification_utc": "2026-12-23T12:30:30Z"
+    "derniere_verification_utc": "2026-12-23T12:45:34Z"
    },
    "correction": {
     "version": 1,
@@ -1193,7 +1193,7 @@
     "verifiee_le_utc": "2026-12-23T12:30:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-23T12:30:30Z",
-    "derniere_verification_utc": "2026-12-23T12:30:30Z"
+    "derniere_verification_utc": "2026-12-23T12:45:34Z"
    },
    "correction": {
     "version": 2,
@@ -1256,15 +1256,68 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "CHEVAUX_SOUS_ORDRES"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 6,
+     "nom": "NELLY DES CHARMES",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 12,
+     "nom": "NIKE RIVER",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 8,
+     "nom": "NINO DE LIGNY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 3,
+     "nom": "NAGUERE TURGOT",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 1,
+     "nom": "NOUIC DI PALBA",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    6,
+    12,
+    8,
+    3,
+    1
+   ],
+   "non_classes": [
+    {
+     "num": 9,
+     "nom": "NIKITA DES ILES",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 15,
+     "nom": "NECTAR DU PERCHE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 16,
+     "nom": "NOLDO D'ECHAL",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1276,21 +1329,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/23122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-23T12:45:34Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-23T12:45:34Z",
+    "derniere_verification_utc": "2026-12-23T12:45:34Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-23T12:45:34Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       6,
+       12,
+       8,
+       3,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -1315,7 +1383,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
