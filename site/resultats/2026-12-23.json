@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "7c94425ea5c12cca0b6faae54c12df26d9919b63",
-  "run_id": "51326847259",
+  "commit": "fde0aeb3b221a004bb2187ef3bb74bd03b3cb9c6",
+  "run_id": "51329709914",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-23",
- "genere_le_utc": "2026-12-23T12:04:32Z",
+ "genere_le_utc": "2026-12-23T12:20:22Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 23,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 22,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 2,
   "ANNULEE": 0
  },
- "empreinte_sha256": "37d12bb2900bd4a80d624629fd153482b67618d4cf64b4cd8594f75fbf71b701",
+ "empreinte_sha256": "b25a79f588ddd7ada1d0f20c9e2fd5e5bd03ca80672d36ebc7ab03fe11965f58",
  "courses": [
   {
    "course_id": "R1C1_23122026_DEAUVILLE",
@@ -750,7 +750,7 @@
     "verifiee_le_utc": "2026-12-23T11:15:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-23T11:15:28Z",
-    "derniere_verification_utc": "2026-12-23T12:00:33Z"
+    "derniere_verification_utc": "2026-12-23T12:15:32Z"
    },
    "correction": {
     "version": 2,
@@ -941,7 +941,7 @@
     "verifiee_le_utc": "2026-12-23T11:45:44Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-23T11:45:44Z",
-    "derniere_verification_utc": "2026-12-23T12:00:33Z"
+    "derniere_verification_utc": "2026-12-23T12:15:32Z"
    },
    "correction": {
     "version": 1,
@@ -983,15 +983,63 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_AVEC_PHOTO"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 7,
+     "nom": "LOVAT",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 3,
+     "nom": "LILY BECO",
+     "dead_heat": true
+    },
+    {
+     "rang": 2,
+     "num": 5,
+     "nom": "LOUPIAC D'HERFRAIE",
+     "dead_heat": true
+    },
+    {
+     "rang": 4,
+     "num": 2,
+     "nom": "LANCIANO",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 4,
+     "nom": "LANA DE BRUYERE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    7,
+    3,
+    5,
+    2,
+    4
+   ],
+   "non_classes": [
+    {
+     "num": 6,
+     "nom": "LIKE A DESTINY",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 8,
+     "nom": "LADY DE LA NOE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1003,21 +1051,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/23122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-23T12:15:32Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-23T12:15:32Z",
+    "derniere_verification_utc": "2026-12-23T12:15:32Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-23T12:15:32Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       7,
+       3,
+       5,
+       2,
+       4
+      ]
+     }
+    ]
    }
   },
   {
@@ -1042,7 +1105,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
