@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "9d4c6967b393242cd3a9341ca533e8557583590d",
-  "run_id": "51787128014",
+  "commit": "bb911a484e96c1c56fc92d53e42bac517a42eac2",
+  "run_id": "51788893067",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-25",
- "genere_le_utc": "2026-12-25T12:48:47Z",
+ "genere_le_utc": "2026-12-25T13:04:24Z",
  "nb_courses": 15,
  "compte_par_statut": {
-  "EN_ATTENTE": 10,
+  "EN_ATTENTE": 9,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 5,
+  "DEFINITIVE": 6,
   "ANNULEE": 0
  },
- "empreinte_sha256": "b4e86efc5b82b9e4a75d9f1f243dd78dbe48260eb7211778c35561a3928e2cc2",
+ "empreinte_sha256": "e7890cf33a177914fa8d9495be6f619834a446a791a218e1ad608bcef84ba902",
  "courses": [
   {
    "course_id": "R1C1_25122026_VINCENNES",
@@ -216,7 +216,7 @@
     "verifiee_le_utc": "2026-12-25T12:00:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-25T12:00:32Z",
-    "derniere_verification_utc": "2026-12-25T12:45:27Z"
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
     "version": 1,
@@ -490,7 +490,7 @@
     "verifiee_le_utc": "2026-12-25T12:45:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-25T12:45:27Z",
-    "derniere_verification_utc": "2026-12-25T12:45:27Z"
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
     "version": 1,
@@ -962,7 +962,7 @@
     "verifiee_le_utc": "2026-12-25T11:15:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-25T11:15:29Z",
-    "derniere_verification_utc": "2026-12-25T12:45:27Z"
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
     "version": 1,
@@ -1104,7 +1104,7 @@
     "verifiee_le_utc": "2026-12-25T11:45:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-25T11:45:28Z",
-    "derniere_verification_utc": "2026-12-25T12:45:27Z"
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
     "version": 1,
@@ -1247,7 +1247,7 @@
     "verifiee_le_utc": "2026-12-25T12:30:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-25T12:30:32Z",
-    "derniere_verification_utc": "2026-12-25T12:45:27Z"
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
     "version": 2,
@@ -1302,41 +1302,160 @@
     "partants_actifs": 9
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 9,
+     "nom": "JIGORO",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 2,
+     "nom": "ASTORIUS",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 7,
+     "nom": "BROOKS",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 8,
+     "nom": "MADISON ROQUE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 1,
+     "nom": "ROCK AND ROLL",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 3,
+     "nom": "ANGE PITOU",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 4,
+     "nom": "SOPRAN MISTERY",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 5,
+     "nom": "DUNSTALL STAR",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    9,
+    2,
+    7,
+    8,
+    1,
+    3,
+    4,
+    5
+   ],
+   "non_classes": [
+    {
+     "num": 6,
+     "nom": "GALIWAY D'ANGE",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "9": 9.6
+    },
+    "simple_place": {
+     "9": 2.4,
+     "2": 1.7,
+     "7": 2.0
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "9-2",
+      "dividende_pour_1_eur": 27.0
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-2",
+      "dividende_pour_1_eur": 6.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-7",
+      "dividende_pour_1_eur": 5.2
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-7",
+      "dividende_pour_1_eur": 4.7
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "9-2-7",
+      "dividende_pour_1_eur": 22.2
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "9-2-7-8",
+      "dividende_pour_1_eur": 647.1
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/25122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-25T13:00:30Z",
+    "definitive_depuis_utc": "2026-12-25T13:00:30Z",
+    "verifiee_le_utc": "2026-12-25T13:00:30Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-25T13:00:30Z",
+    "derniere_verification_utc": "2026-12-25T13:00:30Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-25T13:00:30Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       9,
+       2,
+       7,
+       8,
+       1,
+       3,
+       4,
+       5
+      ]
+     }
+    ]
    }
   },
   {
@@ -1350,9 +1469,9 @@
     "libelle": "PRIX JEAN DOUMEN",
     "discipline": "OBSTACLE_HAIE",
     "distance_m": 3400,
-    "heure_depart_utc": "2026-12-25T13:15:00Z",
+    "heure_depart_utc": "2026-12-25T13:21:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "13:15 GMT (14:15 Paris)",
+    "heure_depart_affichee": "13:21 GMT (14:21 Paris)",
     "partants_declares": 11,
     "partants_actifs": 10
    },
@@ -1361,7 +1480,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
