@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "51a0a39320a01a58bd846fcfde1f50db271fd8b5",
-  "run_id": "51946239051",
+  "commit": "d21ff65429695193fbf46a49182b15a68df25de1",
+  "run_id": "51947922802",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-26",
- "genere_le_utc": "2026-12-26T12:17:52Z",
+ "genere_le_utc": "2026-12-26T12:33:42Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 21,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "3e756dab81880bc28a72a38fed6e033ee66016ef499dc5933dca10ad279d7c22",
+ "empreinte_sha256": "ad53987054403ea2ed36a0eb353d0b00e0844e143a1dd237086ec325444a98a0",
  "courses": [
   {
    "course_id": "R1C1_26122026_VINCENNES",
@@ -36,15 +36,71 @@
     "partants_actifs": 12
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 4,
+     "nom": "LARPENT CELESTE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 1,
+     "nom": "LUCKY DE POMMERAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 3,
+     "nom": "LEGO DES BROUETS",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 10,
+     "nom": "LINDOR DE L'AVRE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    4,
+    1,
+    3,
+    10
+   ],
+   "non_classes": [
+    {
+     "num": 2,
+     "nom": "LE DIABLE BLANC",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 6,
+     "nom": "LADISLAS DU CANET",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 7,
+     "nom": "LE GRAND MASSIF",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 8,
+     "nom": "LABRAX DU SKY",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 11,
+     "nom": "LOOKING DU CAIEU",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -56,21 +112,35 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/26122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-26T12:30:38Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-26T12:30:38Z",
+    "derniere_verification_utc": "2026-12-26T12:30:38Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-26T12:30:38Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       1,
+       3,
+       10
+      ]
+     }
+    ]
    }
   },
   {
@@ -95,7 +165,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -642,7 +712,7 @@
     "verifiee_le_utc": "2026-12-26T11:15:46Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-26T11:15:46Z",
-    "derniere_verification_utc": "2026-12-26T12:15:25Z"
+    "derniere_verification_utc": "2026-12-26T12:30:38Z"
    },
    "correction": {
     "version": 2,
@@ -866,7 +936,7 @@
     "verifiee_le_utc": "2026-12-26T11:45:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-26T11:45:32Z",
-    "derniere_verification_utc": "2026-12-26T12:15:25Z"
+    "derniere_verification_utc": "2026-12-26T12:30:38Z"
    },
    "correction": {
     "version": 1,
@@ -1066,7 +1136,7 @@
     "verifiee_le_utc": "2026-12-26T12:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-26T12:15:25Z",
-    "derniere_verification_utc": "2026-12-26T12:15:25Z"
+    "derniere_verification_utc": "2026-12-26T12:30:38Z"
    },
    "correction": {
     "version": 1,
@@ -1114,7 +1184,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "JOKEYS_MONTENT_A_CHEVAL"
    },
    "classement": [],
    "arrivee": [],
