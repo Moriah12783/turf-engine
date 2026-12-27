@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "ef317ec5a7b4b71b0f546d40e008e0ad7fdc06e8",
-  "run_id": "52101859265",
+  "commit": "a874652add64c20cdacdc4d93e0c22654c406ac8",
+  "run_id": "52103552364",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-27",
- "genere_le_utc": "2026-12-27T11:33:54Z",
+ "genere_le_utc": "2026-12-27T11:49:24Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 23,
+  "EN_ATTENTE": 22,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 2,
+  "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "b9ee70b61c57c4c79c34fc8cf3a1c9458e7daae8004c7cc539b324a82cd799e8",
+ "empreinte_sha256": "488daa85e793669d9ceaa45d835ea3194e388b992d7ccb9aa1c435dcece355a6",
  "courses": [
   {
    "course_id": "R1C1_27122026_VINCENNES",
@@ -628,7 +628,7 @@
     "verifiee_le_utc": "2026-12-27T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-27T10:45:25Z",
-    "derniere_verification_utc": "2026-12-27T11:30:27Z"
+    "derniere_verification_utc": "2026-12-27T11:45:31Z"
    },
    "correction": {
     "version": 1,
@@ -800,7 +800,7 @@
     "verifiee_le_utc": "2026-12-27T11:15:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-27T11:15:30Z",
-    "derniere_verification_utc": "2026-12-27T11:30:27Z"
+    "derniere_verification_utc": "2026-12-27T11:45:31Z"
    },
    "correction": {
     "version": 1,
@@ -845,14 +845,128 @@
     "partants_actifs": 16
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "CHEVAUX_SOUS_ORDRES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 15,
+     "nom": "LEIA ORGANA",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 6,
+     "nom": "NARCO NISED",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 13,
+     "nom": "SIMPLY GAME",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 10,
+     "nom": "ENBAKIRUN",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 8,
+     "nom": "POWER GOLD",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 14,
+     "nom": "LA SAYNIORITA",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 4,
+     "nom": "ARVEN GLAZ",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 1,
+     "nom": "GUJANAIS",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 2,
+     "nom": "SPELONCATO",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 11,
+     "nom": "AUSPICIOUS",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 12,
+     "nom": "BLOOMERALL",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 16,
+     "nom": "CANDINETTE",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 3,
+     "nom": "MARMOUZ",
+     "dead_heat": false
+    },
+    {
+     "rang": 14,
+     "num": 5,
+     "nom": "WOOD STORM",
+     "dead_heat": false
+    },
+    {
+     "rang": 15,
+     "num": 9,
+     "nom": "SILVERO",
+     "dead_heat": false
+    },
+    {
+     "rang": 16,
+     "num": 7,
+     "nom": "LIGHT MARC",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    15,
+    6,
+    13,
+    10,
+    8,
+    14,
+    4,
+    1,
+    2,
+    11,
+    12,
+    16,
+    3,
+    5,
+    9,
+    7
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
@@ -865,21 +979,47 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/27122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-27T11:45:31Z",
+    "definitive_depuis_utc": "2026-12-27T11:45:31Z",
+    "verifiee_le_utc": "2026-12-27T11:45:31Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-27T11:45:31Z",
+    "derniere_verification_utc": "2026-12-27T11:45:31Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-27T11:45:31Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       15,
+       6,
+       13,
+       10,
+       8,
+       14,
+       4,
+       1,
+       2,
+       11,
+       12,
+       16,
+       3,
+       5,
+       9,
+       7
+      ]
+     }
+    ]
    }
   },
   {
