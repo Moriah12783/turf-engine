@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "a5bd66c509d0d5971bbc1df876730dc9d554332c",
-  "run_id": "52095139937",
+  "commit": "a83daae5517811e7ba2b68d1fd4a1831abb77d4c",
+  "run_id": "52096832265",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-27",
- "genere_le_utc": "2026-12-27T10:33:50Z",
+ "genere_le_utc": "2026-12-27T10:48:05Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 25,
+  "EN_ATTENTE": 24,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "ed2ae024f175110b38e3363de0ec2839354bd1f5fe1dee4d6d9bf84d1b8bee9e",
+ "empreinte_sha256": "6b74776ee9fb1d45173eee90ac7cecd4b2950929b73879af5bd7e275435ed9ab",
  "courses": [
   {
    "course_id": "R1C1_27122026_VINCENNES",
@@ -541,41 +541,114 @@
     "partants_actifs": 5
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 5,
+     "nom": "PASSAGE VALLET",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 2,
+     "nom": "SARMAD",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 1,
+     "nom": "NEW BILL",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 4,
+     "nom": "PRINCE D'AZUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 3,
+     "nom": "DRONGO",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    5,
+    2,
+    1,
+    4,
+    3
+   ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "5": 7.2
+    },
+    "simple_place": {
+     "5": 2.2,
+     "2": 1.2
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_ORDRE",
+      "combinaison": "5-2",
+      "dividende_pour_1_eur": 19.9
+     },
+     {
+      "type_pari": "TRIO_ORDRE",
+      "combinaison": "5-2-1",
+      "dividende_pour_1_eur": 26.5
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "5-2-1-4",
+      "dividende_pour_1_eur": 149.4
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/27122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-27T10:45:25Z",
+    "definitive_depuis_utc": "2026-12-27T10:45:25Z",
+    "verifiee_le_utc": "2026-12-27T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-27T10:45:25Z",
+    "derniere_verification_utc": "2026-12-27T10:45:25Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-27T10:45:25Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       2,
+       1,
+       4,
+       3
+      ]
+     }
+    ]
    }
   },
   {
@@ -600,7 +673,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
