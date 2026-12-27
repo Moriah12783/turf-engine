@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "e0aec17d92ddbf5e740f25fb44abb593e26f55e0",
-  "run_id": "52105223873",
+  "commit": "f8694f3e59ffd00df906d133f491cf6eb2cc6c1d",
+  "run_id": "52106978610",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-27",
- "genere_le_utc": "2026-12-27T12:03:08Z",
+ "genere_le_utc": "2026-12-27T12:18:11Z",
  "nb_courses": 25,
  "compte_par_statut": {
-  "EN_ATTENTE": 22,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 21,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "62a34e81b0d5b6770138263b6c4f39ad4e4dfa7a9de1a9dea1610efac6c5935b",
+ "empreinte_sha256": "6e1748eb3d4e544d35d89ad16e5a41c3a2cb5e9979ef23bb225a43b55a14e5ed",
  "courses": [
   {
    "course_id": "R1C1_27122026_VINCENNES",
@@ -29,9 +29,9 @@
     "libelle": "PRIX DE LENS",
     "discipline": "TROT_MONTE",
     "distance_m": 2700,
-    "heure_depart_utc": "2026-12-27T12:23:00Z",
+    "heure_depart_utc": "2026-12-27T12:26:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "12:23 GMT (13:23 Paris)",
+    "heure_depart_affichee": "12:26 GMT (13:26 Paris)",
     "partants_declares": 11,
     "partants_actifs": 11
    },
@@ -628,7 +628,7 @@
     "verifiee_le_utc": "2026-12-27T10:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-27T10:45:25Z",
-    "derniere_verification_utc": "2026-12-27T12:00:31Z"
+    "derniere_verification_utc": "2026-12-27T12:15:30Z"
    },
    "correction": {
     "version": 1,
@@ -800,7 +800,7 @@
     "verifiee_le_utc": "2026-12-27T11:15:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-27T11:15:30Z",
-    "derniere_verification_utc": "2026-12-27T12:00:31Z"
+    "derniere_verification_utc": "2026-12-27T12:15:30Z"
    },
    "correction": {
     "version": 1,
@@ -1055,7 +1055,7 @@
     "verifiee_le_utc": "2026-12-27T11:45:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-27T11:45:31Z",
-    "derniere_verification_utc": "2026-12-27T12:00:31Z"
+    "derniere_verification_utc": "2026-12-27T12:15:30Z"
    },
    "correction": {
     "version": 1,
@@ -1107,14 +1107,51 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "CHEVAUX_ENTRENT_EN_PISTE"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 3,
+     "nom": "STRELLING",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 12,
+     "nom": "RUN LIKE CHOPE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 7,
+     "nom": "MORNING DEW",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 11,
+     "nom": "LUCKY LOCO",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 2,
+     "nom": "OBLINSKHA",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    3,
+    12,
+    7,
+    11,
+    2
+   ],
    "non_classes": [],
    "non_partants": [
     {
@@ -1132,21 +1169,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/27122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-27T12:15:30Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-27T12:15:30Z",
+    "derniere_verification_utc": "2026-12-27T12:15:30Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-27T12:15:30Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       3,
+       12,
+       7,
+       11,
+       2
+      ]
+     }
+    ]
    }
   },
   {
