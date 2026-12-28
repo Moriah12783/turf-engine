@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "6381e9db51ac06b48c9e7bb707367c692b1bbc5a",
-  "run_id": "52280866927",
+  "commit": "ae33049bcf23b16599bc52673f94eac4cd0799b3",
+  "run_id": "52283328704",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-28",
- "genere_le_utc": "2026-12-28T11:03:20Z",
+ "genere_le_utc": "2026-12-28T11:18:45Z",
  "nb_courses": 34,
  "compte_par_statut": {
-  "EN_ATTENTE": 32,
+  "EN_ATTENTE": 31,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 2,
+  "DEFINITIVE": 3,
   "ANNULEE": 0
  },
- "empreinte_sha256": "e61bf694e7cec1f59387ae68f76e35147c9d47581292d33d6afa948c1489350d",
+ "empreinte_sha256": "44d4efc5faf0fb5a605f4e736e0fce37f5eede205b5de250bd0abea27d1153a6",
  "courses": [
   {
    "course_id": "R1C1_28122026_PAU",
@@ -123,7 +123,7 @@
     "verifiee_le_utc": "2026-12-28T10:45:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-28T10:45:30Z",
-    "derniere_verification_utc": "2026-12-28T11:00:34Z"
+    "derniere_verification_utc": "2026-12-28T11:15:36Z"
    },
    "correction": {
     "version": 1,
@@ -164,14 +164,44 @@
     "partants_actifs": 7
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "CHEVAUX_SOUS_ORDRES"
+    "pmu_statut": "ARRIVEE_DEFINITIVE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 5,
+     "nom": "L'AS DE COEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 7,
+     "nom": "KING D'ALENE",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 6,
+     "nom": "THEQUIETMAN",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 1,
+     "nom": "KAHID DE FREGANDE",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    5,
+    7,
+    6,
+    1
+   ],
    "non_classes": [],
    "non_partants": [
     {
@@ -180,30 +210,106 @@
     }
    ],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "5": 3.3
+    },
+    "simple_place": {
+     "5": 1.4,
+     "7": 2.1,
+     "6": 1.7
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "5-7",
+      "dividende_pour_1_eur": 8.5
+     },
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "5-NP",
+      "dividende_pour_1_eur": 2.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-7",
+      "dividende_pour_1_eur": 4.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-6",
+      "dividende_pour_1_eur": 3.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-6",
+      "dividende_pour_1_eur": 5.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-NP",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-NP",
+      "dividende_pour_1_eur": 2.0
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-NP",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "5-7-6",
+      "dividende_pour_1_eur": 16.2
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "5-7-NP",
+      "dividende_pour_1_eur": 8.4
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "5-7-6-1",
+      "dividende_pour_1_eur": 148.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/28122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-28T11:15:36Z",
+    "definitive_depuis_utc": "2026-12-28T11:15:36Z",
+    "verifiee_le_utc": "2026-12-28T11:15:36Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-28T11:15:36Z",
+    "derniere_verification_utc": "2026-12-28T11:15:36Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-28T11:15:36Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       7,
+       6,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -819,7 +925,7 @@
     "verifiee_le_utc": "2026-12-28T11:00:34Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-28T11:00:34Z",
-    "derniere_verification_utc": "2026-12-28T11:00:34Z"
+    "derniere_verification_utc": "2026-12-28T11:15:36Z"
    },
    "correction": {
     "version": 1,
@@ -872,7 +978,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
    },
    "classement": [],
    "arrivee": [],
