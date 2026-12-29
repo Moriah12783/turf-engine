@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "7c90bbef2e3516a78dac6d32fee18777215aaf0c",
-  "run_id": "52506191784",
+  "commit": "84ab5f2b927c099a60af4621563154399879fe31",
+  "run_id": "52508716000",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-29",
- "genere_le_utc": "2026-12-29T11:04:56Z",
+ "genere_le_utc": "2026-12-29T11:19:22Z",
  "nb_courses": 23,
  "compte_par_statut": {
-  "EN_ATTENTE": 23,
+  "EN_ATTENTE": 22,
   "PROVISOIRE": 0,
-  "DEFINITIVE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "5d62ca4f01e8ee2e83037a117cef723adfc738e556137373f7cb0adec7ef91ed",
+ "empreinte_sha256": "52d2e1345419f4df36c88ca31a7ef201d46e876c36b7122ad384d50f49e63b2d",
  "courses": [
   {
    "course_id": "R1C1_29122026_VINCENNES",
@@ -491,14 +491,65 @@
     "partants_actifs": 7
    },
    "statut": {
-    "code": "EN_ATTENTE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "DEPART_CONFIRME"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
-   "classement": [],
-   "arrivee": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 4,
+     "nom": "GRANOLA DE MARCE",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 5,
+     "nom": "NOBLE DE CHOEUR",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 6,
+     "nom": "NITRO DES MOTTES",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 2,
+     "nom": "SPRINGSTEEL",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 8,
+     "nom": "SISKA",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 3,
+     "nom": "NOCES DE KARWIN",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 1,
+     "nom": "DEAL DAILY",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    4,
+    5,
+    6,
+    2,
+    8,
+    3,
+    1
+   ],
    "non_classes": [],
    "non_partants": [
     {
@@ -507,30 +558,114 @@
     }
    ],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "4": 1.8
+    },
+    "simple_place": {
+     "4": 1.2,
+     "5": 1.6,
+     "6": 1.8
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "4-5",
+      "dividende_pour_1_eur": 3.6
+     },
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "4-NP",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-5",
+      "dividende_pour_1_eur": 2.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-6",
+      "dividende_pour_1_eur": 2.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-6",
+      "dividende_pour_1_eur": 3.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-NP",
+      "dividende_pour_1_eur": 1.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-NP",
+      "dividende_pour_1_eur": 1.4
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "6-NP",
+      "dividende_pour_1_eur": 1.5
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "4-5-6",
+      "dividende_pour_1_eur": 8.9
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "4-5-NP",
+      "dividende_pour_1_eur": 4.8
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "4-5-6-2",
+      "dividende_pour_1_eur": 80.1
+     },
+     {
+      "type_pari": "SUPER_QUATRE",
+      "combinaison": "4-5-6-NP",
+      "dividende_pour_1_eur": 38.9
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/29122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "premiere_lecture_utc": "2026-12-29T11:15:29Z",
+    "definitive_depuis_utc": "2026-12-29T11:15:29Z",
+    "verifiee_le_utc": "2026-12-29T11:15:29Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-29T11:15:29Z",
+    "derniere_verification_utc": "2026-12-29T11:15:29Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "DEFINITIVE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-29T11:15:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       5,
+       6,
+       2,
+       8,
+       3,
+       1
+      ]
+     }
+    ]
    }
   },
   {
@@ -544,9 +679,9 @@
     "libelle": "PRIX DU CAP FERRAT",
     "discipline": "OBSTACLE_HAIE",
     "distance_m": 3400,
-    "heure_depart_utc": "2026-12-29T11:23:00Z",
+    "heure_depart_utc": "2026-12-29T11:25:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "11:23 GMT (12:23 Paris)",
+    "heure_depart_affichee": "11:25 GMT (12:25 Paris)",
     "partants_declares": 8,
     "partants_actifs": 8
    },
@@ -555,7 +690,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
