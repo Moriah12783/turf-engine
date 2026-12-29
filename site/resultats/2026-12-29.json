@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "3d99581f00f496c73eedd79e3595f707e0e09141",
-  "run_id": "52525875052",
+  "commit": "aa6ed6c8dfeb0b20fd89d54faeedec7dfc1793fc",
+  "run_id": "52528477931",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-29",
- "genere_le_utc": "2026-12-29T13:02:59Z",
+ "genere_le_utc": "2026-12-29T13:19:34Z",
  "nb_courses": 23,
  "compte_par_statut": {
   "EN_ATTENTE": 18,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 4,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 5,
   "ANNULEE": 0
  },
- "empreinte_sha256": "7939b5c64932f2a99ccf7871e34f1d0825c188bb048b5d83ee03dc260f035844",
+ "empreinte_sha256": "a8bd0c53bdccca4decd0bc0b7e361c9e4c8955ed838f0706bafece8b13c2181d",
  "courses": [
   {
    "course_id": "R1C1_29122026_VINCENNES",
@@ -36,11 +36,11 @@
     "partants_actifs": 13
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -72,6 +72,54 @@
      "num": 9,
      "nom": "PANTOCRATOR",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "CAVIAR FROM MINE",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 13,
+     "nom": "HELIOS SOMOLLI",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 10,
+     "nom": "KOMPANY VINCENT",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 3,
+     "nom": "HERAKLION DESBOIS",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 6,
+     "nom": "EVERY TIME WINNER",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 4,
+     "nom": "KISS ME AGAIN",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 7,
+     "nom": "MATEO DI QUATTRO",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 12,
+     "nom": "JIBI DU FRUITIER",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -79,16 +127,136 @@
     2,
     11,
     1,
-    9
+    9,
+    8,
+    13,
+    10,
+    3,
+    6,
+    4,
+    7,
+    12
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "5": 2.0
+    },
+    "simple_place": {
+     "5": 1.3,
+     "2": 2.0,
+     "11": 1.8
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "5-2",
+      "dividende_pour_1_eur": 6.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-2",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-11",
+      "dividende_pour_1_eur": 2.9
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "2-11",
+      "dividende_pour_1_eur": 4.6
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-2",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-11",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-1",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-11",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "2-1",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "11-1",
+      "dividende_pour_1_eur": 1.7
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "5-2-11-1",
+      "dividende_pour_1_eur": 1.9
+     },
+     {
+      "type_pari": "TIERCE",
+      "combinaison": "5-2-11",
+      "dividende_pour_1_eur": 4.1
+     },
+     {
+      "type_pari": "QUARTE_PLUS",
+      "combinaison": "5-2-11-1",
+      "dividende_pour_1_eur": 5.2
+     },
+     {
+      "type_pari": "QUARTE_PLUS",
+      "combinaison": "5-2-11",
+      "dividende_pour_1_eur": 1.6
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-2-11-1-9",
+      "dividende_pour_1_eur": 4.2
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-2-11-1",
+      "dividende_pour_1_eur": 1.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-2-11-9",
+      "dividende_pour_1_eur": 1.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-2-1-9",
+      "dividende_pour_1_eur": 1.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-11-1-9",
+      "dividende_pour_1_eur": 1.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "2-11-1-9",
+      "dividende_pour_1_eur": 1.1
+     },
+     {
+      "type_pari": "QUINTE_PLUS",
+      "combinaison": "5-2-11",
+      "dividende_pour_1_eur": 1.1
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -98,14 +266,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-29T13:00:31Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-29T13:15:31Z",
+    "verifiee_le_utc": "2026-12-29T13:15:31Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-29T13:00:31Z",
-    "derniere_verification_utc": "2026-12-29T13:00:31Z"
+    "derniere_modification_utc": "2026-12-29T13:15:31Z",
+    "derniere_verification_utc": "2026-12-29T13:15:31Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -120,6 +288,28 @@
        11,
        1,
        9
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-29T13:15:31Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       5,
+       2,
+       11,
+       1,
+       9,
+       8,
+       13,
+       10,
+       3,
+       6,
+       4,
+       7,
+       12
       ]
      }
     ]
@@ -140,7 +330,7 @@
     "heure_depart_source": "PMU_HEUREDEPART",
     "heure_depart_affichee": "13:30 GMT (14:30 Paris)",
     "partants_declares": 16,
-    "partants_actifs": 16
+    "partants_actifs": 15
    },
    "statut": {
     "code": "EN_ATTENTE",
@@ -152,7 +342,12 @@
    "classement": [],
    "arrivee": [],
    "non_classes": [],
-   "non_partants": [],
+   "non_partants": [
+    {
+     "num": 3,
+     "nom": "OLIVERIE D'AGADIR"
+    }
+   ],
    "rapports": {
     "disponibles": false,
     "unite": "EUR pour 1 EUR de mise",
@@ -695,7 +890,7 @@
     "verifiee_le_utc": "2026-12-29T11:15:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-29T11:15:29Z",
-    "derniere_verification_utc": "2026-12-29T13:00:31Z"
+    "derniere_verification_utc": "2026-12-29T13:15:31Z"
    },
    "correction": {
     "version": 1,
@@ -861,7 +1056,7 @@
     "verifiee_le_utc": "2026-12-29T11:45:28Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-29T11:45:28Z",
-    "derniere_verification_utc": "2026-12-29T13:00:31Z"
+    "derniere_verification_utc": "2026-12-29T13:15:31Z"
    },
    "correction": {
     "version": 1,
@@ -1063,7 +1258,7 @@
     "verifiee_le_utc": "2026-12-29T12:15:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-29T12:15:30Z",
-    "derniere_verification_utc": "2026-12-29T13:00:31Z"
+    "derniere_verification_utc": "2026-12-29T13:15:31Z"
    },
    "correction": {
     "version": 1,
@@ -1269,7 +1464,7 @@
     "verifiee_le_utc": "2026-12-29T13:00:31Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-29T13:00:31Z",
-    "derniere_verification_utc": "2026-12-29T13:00:31Z"
+    "derniere_verification_utc": "2026-12-29T13:15:31Z"
    },
    "correction": {
     "version": 2,
@@ -1330,7 +1525,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_CONFIRME"
    },
    "classement": [],
    "arrivee": [],
