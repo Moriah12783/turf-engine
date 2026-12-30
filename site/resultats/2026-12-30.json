@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "7ed9eab06363821d985e92a3f5f33a5fab57706c",
-  "run_id": "52738412803",
+  "commit": "abc7e9af93a35d945f11ad7cde9feb031946e3c9",
+  "run_id": "52740769221",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-30",
- "genere_le_utc": "2026-12-30T11:19:22Z",
+ "genere_le_utc": "2026-12-30T11:35:06Z",
  "nb_courses": 30,
  "compte_par_statut": {
-  "EN_ATTENTE": 28,
-  "PROVISOIRE": 0,
+  "EN_ATTENTE": 27,
+  "PROVISOIRE": 1,
   "DEFINITIVE": 2,
   "ANNULEE": 0
  },
- "empreinte_sha256": "6fb4ffb71022c28a489b11383300cbce15618b683375ff8dc3667c7f9f0597ca",
+ "empreinte_sha256": "e44c5c434335f9e012a317d299b61a4090b66ffcd960327377888950191ec4af",
  "courses": [
   {
    "course_id": "R1C1_30122026_DEAUVILLE",
@@ -698,7 +698,7 @@
     "verifiee_le_utc": "2026-12-30T10:45:32Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-30T10:45:32Z",
-    "derniere_verification_utc": "2026-12-30T11:15:29Z"
+    "derniere_verification_utc": "2026-12-30T11:30:35Z"
    },
    "correction": {
     "version": 2,
@@ -929,7 +929,7 @@
     "verifiee_le_utc": "2026-12-30T11:15:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2026-12-30T11:15:29Z",
-    "derniere_verification_utc": "2026-12-30T11:15:29Z"
+    "derniere_verification_utc": "2026-12-30T11:30:35Z"
    },
    "correction": {
     "version": 2,
@@ -984,15 +984,68 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_AVEC_PHOTO"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 10,
+     "nom": "KALATHAS DU BOCAGE",
+     "dead_heat": true
+    },
+    {
+     "rang": 1,
+     "num": 11,
+     "nom": "KAPELLA FABULET",
+     "dead_heat": true
+    },
+    {
+     "rang": 3,
+     "num": 3,
+     "nom": "KRALL DE CORDAY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 6,
+     "nom": "KAOUITO DES GLENAN",
+     "dead_heat": true
+    },
+    {
+     "rang": 4,
+     "num": 13,
+     "nom": "KONTESSA DREAM",
+     "dead_heat": true
+    }
+   ],
+   "arrivee": [
+    10,
+    11,
+    3,
+    6,
+    13
+   ],
+   "non_classes": [
+    {
+     "num": 8,
+     "nom": "KALINDA SPOKEN",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 9,
+     "nom": "KIF DE COSSE",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 14,
+     "nom": "IBRAHISCO",
+     "incident": "ARRETE"
+    }
+   ],
    "non_partants": [
     {
      "num": 4,
@@ -1009,21 +1062,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/30122026"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2026-12-30T11:30:35Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2026-12-30T11:30:35Z",
+    "derniere_verification_utc": "2026-12-30T11:30:35Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2026-12-30T11:30:35Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       10,
+       11,
+       3,
+       6,
+       13
+      ]
+     }
+    ]
    }
   },
   {
@@ -1436,7 +1504,7 @@
     "heure_depart_source": "PMU_HEUREDEPART",
     "heure_depart_affichee": "14:57 GMT (15:57 Paris)",
     "partants_declares": 15,
-    "partants_actifs": 14
+    "partants_actifs": 13
    },
    "statut": {
     "code": "EN_ATTENTE",
@@ -1449,6 +1517,10 @@
    "arrivee": [],
    "non_classes": [],
    "non_partants": [
+    {
+     "num": 3,
+     "nom": "NEGUEV"
+    },
     {
      "num": 15,
      "nom": "NERON DE BEAULIEU"
