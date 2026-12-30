@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "dd49d67892a0604e033e00888f2e1fe38d856754",
-  "run_id": "52731197830",
+  "commit": "8f48efa544407cae8286da5146c049190109242a",
+  "run_id": "52733601900",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2026-12-30",
- "genere_le_utc": "2026-12-30T10:34:40Z",
+ "genere_le_utc": "2026-12-30T10:49:50Z",
  "nb_courses": 30,
  "compte_par_statut": {
   "EN_ATTENTE": 29,
-  "PROVISOIRE": 1,
-  "DEFINITIVE": 0,
+  "PROVISOIRE": 0,
+  "DEFINITIVE": 1,
   "ANNULEE": 0
  },
- "empreinte_sha256": "7a1fb1871e3a837c09bd7e2b5f6e2c5ac41e145d04f138e40b50754e3077dfe4",
+ "empreinte_sha256": "6a6f618130c7d7f87cc928aea1404295aa0681b9cd510ca3986d35aa145fe383",
  "courses": [
   {
    "course_id": "R1C1_30122026_DEAUVILLE",
@@ -500,11 +500,11 @@
     "partants_actifs": 18
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -536,6 +536,48 @@
      "num": 15,
      "nom": "MY HOPE FLIGNY",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 13,
+     "nom": "MARACANA BEACH",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 3,
+     "nom": "MAE SCOTT",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 8,
+     "nom": "MEGANE DE VALMONT",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 2,
+     "nom": "MISS MOON",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 12,
+     "nom": "MAIWENN D'AVEL",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 4,
+     "nom": "MAYFAIR",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 6,
+     "nom": "MATY ROYALE",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -543,7 +585,14 @@
     7,
     16,
     14,
-    15
+    15,
+    13,
+    3,
+    8,
+    2,
+    12,
+    4,
+    6
    ],
    "non_classes": [
     {
@@ -564,11 +613,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "17": 4.5
+    },
+    "simple_place": {
+     "17": 1.6,
+     "7": 1.9,
+     "16": 2.2
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "17-7",
+      "dividende_pour_1_eur": 9.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "17-7",
+      "dividende_pour_1_eur": 3.8
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "17-16",
+      "dividende_pour_1_eur": 4.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "7-16",
+      "dividende_pour_1_eur": 5.0
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "17-7",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "17-16",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "17-14",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-16",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "7-14",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "16-14",
+      "dividende_pour_1_eur": 3.1
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "17-7-16",
+      "dividende_pour_1_eur": 14.7
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "17-7-16-14",
+      "dividende_pour_1_eur": 2.7
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -578,14 +694,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2026-12-30T10:30:36Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2026-12-30T10:45:32Z",
+    "verifiee_le_utc": "2026-12-30T10:45:32Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2026-12-30T10:30:36Z",
-    "derniere_verification_utc": "2026-12-30T10:30:36Z"
+    "derniere_modification_utc": "2026-12-30T10:45:32Z",
+    "derniere_verification_utc": "2026-12-30T10:45:32Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -600,6 +716,27 @@
        16,
        14,
        15
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2026-12-30T10:45:32Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       17,
+       7,
+       16,
+       14,
+       15,
+       13,
+       3,
+       8,
+       2,
+       12,
+       4,
+       6
       ]
      }
     ]
@@ -627,7 +764,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
