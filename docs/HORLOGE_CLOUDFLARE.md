@@ -160,6 +160,26 @@ Vérifications :
   dans les journaux du Worker) ; le 30/11 à 07h50 UTC, le premier
   « Compteur de la recette A » part.
 
+## Renouveler le jeton (environ 5 minutes)
+
+**Prochaine échéance : novembre 2027. À renouveler avant le 10/11/2027.**
+
+GitHub coupe le jeton **au début** du jour d'expiration, pas à la fin. Le
+31/12/2026, l'horloge n'a rien lancé de la journée et l'édition du matin est
+sortie sans la recette A. Toujours renouveler au moins deux semaines avant.
+
+1. GitHub, **Settings**, **Developer settings**, **Personal access tokens**,
+   **Fine-grained tokens** : ouvre le jeton de l'horloge, puis **Regenerate
+   token**. Le dépôt (`turf-engine`) et la permission (*Actions : Read and
+   write*) sont conservés. L'ancienne valeur cesse aussitôt de marcher : évite
+   les minutes autour de 01h17, 05h05, 05h50 et 07h50 UTC.
+2. Cloudflare, **Workers & Pages**, `turf-horloge`, **Settings**, **Variables
+   and Secrets** : modifie `GITHUB_TOKEN`, colle la nouvelle valeur, **Deploy**.
+3. Transmets au labo l'identifiant de la nouvelle version, jamais le jeton.
+4. Le lendemain, l'onglet *Actions* de GitHub doit montrer le calcul de nuit de
+   05h05 UTC lancé par *workflow_dispatch*. Sinon, lance-le à la main avec
+   l'action `nuit` avant la limite d'écriture du jour.
+
 ## Lire les journaux
 
 | Ligne | Sens |
