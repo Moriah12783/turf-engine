@@ -3,20 +3,20 @@
  "fournisseur": "Elite Turf — prono.elite-turf.fr",
  "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
  "version_code": {
-  "commit": "052736431c7e8f1369f3566be1b3e2d80b246831",
-  "run_id": "53312540567",
+  "commit": "b06a30d36d94f56a2f23ef6ffac96e575c97ac33",
+  "run_id": "53314228686",
   "depot": "Moriah12783/turf-engine"
  },
  "date_course": "2027-01-02",
- "genere_le_utc": "2027-01-02T14:49:48Z",
+ "genere_le_utc": "2027-01-02T15:05:02Z",
  "nb_courses": 32,
  "compte_par_statut": {
-  "EN_ATTENTE": 14,
-  "PROVISOIRE": 2,
-  "DEFINITIVE": 16,
+  "EN_ATTENTE": 13,
+  "PROVISOIRE": 1,
+  "DEFINITIVE": 18,
   "ANNULEE": 0
  },
- "empreinte_sha256": "009e269c9f47eb9e5ee7fc5c74be6053b9aa08400a0db86f80ce5783700f6946",
+ "empreinte_sha256": "f11d339c7de9d2a4a9156b876037a33a0d76420305035124627e7462ad7bdd64",
  "courses": [
   {
    "course_id": "R1C1_02012027_VINCENNES",
@@ -206,7 +206,7 @@
     "verifiee_le_utc": "2027-01-02T12:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T12:45:25Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -445,7 +445,7 @@
     "verifiee_le_utc": "2027-01-02T13:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T13:30:26Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -629,7 +629,7 @@
     "verifiee_le_utc": "2027-01-02T13:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T14:00:28Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -950,7 +950,7 @@
     "verifiee_le_utc": "2027-01-02T14:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T14:30:26Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1002,15 +1002,68 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "EN_ATTENTE",
+    "code": "PROVISOIRE",
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
    },
-   "classement": [],
-   "arrivee": [],
-   "non_classes": [],
+   "classement": [
+    {
+     "rang": 1,
+     "num": 12,
+     "nom": "LOUISA D'ATOUT",
+     "dead_heat": false
+    },
+    {
+     "rang": 2,
+     "num": 4,
+     "nom": "FUNNY GIRL (ITY)",
+     "dead_heat": false
+    },
+    {
+     "rang": 3,
+     "num": 14,
+     "nom": "LITTLE STAR FLEURY",
+     "dead_heat": false
+    },
+    {
+     "rang": 4,
+     "num": 6,
+     "nom": "FAHARAJAH ONE",
+     "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 15,
+     "nom": "LOUVE DE DAIDOU",
+     "dead_heat": false
+    }
+   ],
+   "arrivee": [
+    12,
+    4,
+    14,
+    6,
+    15
+   ],
+   "non_classes": [
+    {
+     "num": 9,
+     "nom": "LOUNA DU LOCHEUR",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 10,
+     "nom": "LOU DU DONJON",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    },
+    {
+     "num": 13,
+     "nom": "FLORIDA BI",
+     "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
+    }
+   ],
    "non_partants": [],
    "rapports": {
     "disponibles": false,
@@ -1022,21 +1075,36 @@
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
     "origine": "PMU (flux public turfinfo, lecture HTTPS vérifiée)",
-    "canal": null,
-    "url_origine": null
+    "canal": "PMU_PROGRAMME",
+    "url_origine": "https://online.turfinfo.api.pmu.fr/rest/client/7/programme/02012027"
    },
    "horodatages": {
-    "premiere_lecture_utc": null,
+    "premiere_lecture_utc": "2027-01-02T15:00:29Z",
     "definitive_depuis_utc": null,
     "verifiee_le_utc": null,
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": null,
-    "derniere_verification_utc": null
+    "derniere_modification_utc": "2027-01-02T15:00:29Z",
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
-    "version": 0,
+    "version": 1,
     "nb_corrections": 0,
-    "historique": []
+    "historique": [
+     {
+      "version": 1,
+      "statut": "PROVISOIRE",
+      "raison": "INITIAL",
+      "horodatage_utc": "2027-01-02T15:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       12,
+       4,
+       14,
+       6,
+       15
+      ]
+     }
+    ]
    }
   },
   {
@@ -1516,7 +1584,7 @@
     "verifiee_le_utc": "2027-01-02T10:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T10:15:25Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1736,7 +1804,7 @@
     "verifiee_le_utc": "2027-01-02T10:45:27Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T10:45:27Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -1959,7 +2027,7 @@
     "verifiee_le_utc": "2027-01-02T11:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T11:15:24Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -2242,7 +2310,7 @@
     "verifiee_le_utc": "2027-01-02T11:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T11:45:25Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -2483,7 +2551,7 @@
     "verifiee_le_utc": "2027-01-02T12:15:30Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T12:15:30Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -2726,7 +2794,7 @@
     "verifiee_le_utc": "2027-01-02T13:00:29Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T13:00:29Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -2962,7 +3030,7 @@
     "verifiee_le_utc": "2027-01-02T13:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T13:45:26Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -3214,7 +3282,7 @@
     "verifiee_le_utc": "2027-01-02T14:15:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T14:15:25Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -3276,11 +3344,11 @@
     "partants_actifs": 15
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -3312,6 +3380,66 @@
      "num": 8,
      "nom": "DREAM IN NORMANDY",
      "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 3,
+     "nom": "MURANO",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 9,
+     "nom": "CLOUD MAN",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 12,
+     "nom": "ECLAIR DE VATI",
+     "dead_heat": false
+    },
+    {
+     "rang": 9,
+     "num": 2,
+     "nom": "SUPERCLASS",
+     "dead_heat": false
+    },
+    {
+     "rang": 10,
+     "num": 7,
+     "nom": "BELLE VICTORIA",
+     "dead_heat": false
+    },
+    {
+     "rang": 11,
+     "num": 10,
+     "nom": "ISTOUTIE",
+     "dead_heat": false
+    },
+    {
+     "rang": 12,
+     "num": 15,
+     "nom": "TUNDRA",
+     "dead_heat": false
+    },
+    {
+     "rang": 13,
+     "num": 6,
+     "nom": "STEPASIDE BELL",
+     "dead_heat": false
+    },
+    {
+     "rang": 14,
+     "num": 14,
+     "nom": "PRINCESS LAURA",
+     "dead_heat": false
+    },
+    {
+     "rang": 15,
+     "num": 1,
+     "nom": "SPRING WAY",
+     "dead_heat": false
     }
    ],
    "arrivee": [
@@ -3319,16 +3447,93 @@
     5,
     13,
     11,
-    8
+    8,
+    3,
+    9,
+    12,
+    2,
+    7,
+    10,
+    15,
+    6,
+    14,
+    1
    ],
    "non_classes": [],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "4": 13.2
+    },
+    "simple_place": {
+     "4": 4.5,
+     "5": 3.8,
+     "13": 15.8
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "4-5",
+      "dividende_pour_1_eur": 58.3
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-5",
+      "dividende_pour_1_eur": 26.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "4-13",
+      "dividende_pour_1_eur": 93.6
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "5-13",
+      "dividende_pour_1_eur": 82.0
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-5",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-13",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "4-11",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-13",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-11",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "13-11",
+      "dividende_pour_1_eur": 6.9
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "4-5-13",
+      "dividende_pour_1_eur": 1475.4
+     },
+     {
+      "type_pari": "MULTI",
+      "combinaison": "4-5-13-11",
+      "dividende_pour_1_eur": 27.6
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -3338,14 +3543,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2027-01-02T14:45:30Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2027-01-02T15:00:29Z",
+    "verifiee_le_utc": "2027-01-02T15:00:29Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2027-01-02T14:45:30Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_modification_utc": "2027-01-02T15:00:29Z",
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -3360,6 +3565,30 @@
        13,
        11,
        8
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2027-01-02T15:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       4,
+       5,
+       13,
+       11,
+       8,
+       3,
+       9,
+       12,
+       2,
+       7,
+       10,
+       15,
+       6,
+       14,
+       1
       ]
      }
     ]
@@ -3376,9 +3605,9 @@
     "libelle": "PRIX DE LA VEULES",
     "discipline": "PLAT",
     "distance_m": 2500,
-    "heure_depart_utc": "2027-01-02T15:09:00Z",
+    "heure_depart_utc": "2027-01-02T15:12:00Z",
     "heure_depart_source": "PMU_HEUREDEPART",
-    "heure_depart_affichee": "15:09 GMT (16:09 Paris)",
+    "heure_depart_affichee": "15:12 GMT (16:12 Paris)",
     "partants_declares": 16,
     "partants_actifs": 14
    },
@@ -3387,7 +3616,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "PROGRAMMEE"
+    "pmu_statut": "ROUGE_AUX_PARTANTS"
    },
    "classement": [],
    "arrivee": [],
@@ -3975,7 +4204,7 @@
     "verifiee_le_utc": "2027-01-02T12:45:25Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T12:45:25Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -4268,7 +4497,7 @@
     "verifiee_le_utc": "2027-01-02T13:15:24Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T13:15:24Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -4511,7 +4740,7 @@
     "verifiee_le_utc": "2027-01-02T13:45:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T13:45:26Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 1,
@@ -4782,7 +5011,7 @@
     "verifiee_le_utc": "2027-01-02T14:30:26Z",
     "enregistree_ancien_systeme_utc": null,
     "derniere_modification_utc": "2027-01-02T14:30:26Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
     "version": 2,
@@ -4839,11 +5068,11 @@
     "partants_actifs": 12
    },
    "statut": {
-    "code": "PROVISOIRE",
-    "definitive": false,
-    "finalite": null,
+    "code": "DEFINITIVE",
+    "definitive": true,
+    "finalite": "VERIFIEE_PMU",
     "annulee": false,
-    "pmu_statut": "ARRIVEE_PROVISOIRE_NON_VALIDEE"
+    "pmu_statut": "ARRIVEE_DEFINITIVE_COMPLETE"
    },
    "classement": [
     {
@@ -4869,13 +5098,41 @@
      "num": 4,
      "nom": "NET DU MOUCHEL",
      "dead_heat": false
+    },
+    {
+     "rang": 5,
+     "num": 2,
+     "nom": "NIKY DE LA CROU",
+     "dead_heat": false
+    },
+    {
+     "rang": 6,
+     "num": 8,
+     "nom": "NESOS DE MER",
+     "dead_heat": false
+    },
+    {
+     "rang": 7,
+     "num": 6,
+     "nom": "NILIPPE MAUZUN",
+     "dead_heat": false
+    },
+    {
+     "rang": 8,
+     "num": 3,
+     "nom": "NARUTO WILLIAMS",
+     "dead_heat": false
     }
    ],
    "arrivee": [
     9,
     1,
     5,
-    4
+    4,
+    2,
+    8,
+    6,
+    3
    ],
    "non_classes": [
     {
@@ -4889,6 +5146,11 @@
      "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
     },
     {
+     "num": 11,
+     "nom": "NEW HOT SUMMER",
+     "incident": "DISTANCE"
+    },
+    {
      "num": 12,
      "nom": "NARCO DE CHANLECY",
      "incident": "DISQUALIFIE_POUR_ALLURE_IRREGULIERE"
@@ -4896,11 +5158,78 @@
    ],
    "non_partants": [],
    "rapports": {
-    "disponibles": false,
+    "disponibles": true,
     "unite": "EUR pour 1 EUR de mise",
-    "simple_gagnant": {},
-    "simple_place": {},
-    "autres": []
+    "simple_gagnant": {
+     "9": 11.0
+    },
+    "simple_place": {
+     "9": 3.0,
+     "1": 4.8,
+     "5": 2.8
+    },
+    "autres": [
+     {
+      "type_pari": "COUPLE_GAGNANT",
+      "combinaison": "9-1",
+      "dividende_pour_1_eur": 125.7
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-1",
+      "dividende_pour_1_eur": 28.5
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "9-5",
+      "dividende_pour_1_eur": 19.1
+     },
+     {
+      "type_pari": "COUPLE_PLACE",
+      "combinaison": "1-5",
+      "dividende_pour_1_eur": 30.7
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-1",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-5",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "9-4",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-5",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "1-4",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "DEUX_SUR_QUATRE",
+      "combinaison": "5-4",
+      "dividende_pour_1_eur": 17.4
+     },
+     {
+      "type_pari": "TRIO",
+      "combinaison": "9-1-5",
+      "dividende_pour_1_eur": 512.8
+     },
+     {
+      "type_pari": "MINI_MULTI",
+      "combinaison": "9-1-5-4",
+      "dividende_pour_1_eur": 34.3
+     }
+    ]
    },
    "source": {
     "fournisseur": "Elite Turf — prono.elite-turf.fr",
@@ -4910,14 +5239,14 @@
    },
    "horodatages": {
     "premiere_lecture_utc": "2027-01-02T14:45:30Z",
-    "definitive_depuis_utc": null,
-    "verifiee_le_utc": null,
+    "definitive_depuis_utc": "2027-01-02T15:00:29Z",
+    "verifiee_le_utc": "2027-01-02T15:00:29Z",
     "enregistree_ancien_systeme_utc": null,
-    "derniere_modification_utc": "2027-01-02T14:45:30Z",
-    "derniere_verification_utc": "2027-01-02T14:45:30Z"
+    "derniere_modification_utc": "2027-01-02T15:00:29Z",
+    "derniere_verification_utc": "2027-01-02T15:00:29Z"
    },
    "correction": {
-    "version": 1,
+    "version": 2,
     "nb_corrections": 0,
     "historique": [
      {
@@ -4931,6 +5260,23 @@
        1,
        5,
        4
+      ]
+     },
+     {
+      "version": 2,
+      "statut": "DEFINITIVE",
+      "raison": "PROVISOIRE_VERS_DEFINITIVE",
+      "horodatage_utc": "2027-01-02T15:00:29Z",
+      "source": "PMU_PROGRAMME",
+      "classement": [
+       9,
+       1,
+       5,
+       4,
+       2,
+       8,
+       6,
+       3
       ]
      }
     ]
@@ -4958,7 +5304,7 @@
     "definitive": false,
     "finalite": null,
     "annulee": false,
-    "pmu_statut": "ROUGE_AUX_PARTANTS"
+    "pmu_statut": "DEPART_DANS_TROIS_MINUTES"
    },
    "classement": [],
    "arrivee": [],
